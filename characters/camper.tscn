@@ -1,0 +1,276 @@
+[gd_scene format=3 uid="uid://c4jrxd1mx66eg"]
+
+[ext_resource type="Texture2D" uid="uid://c6bcssv0281lu" path="res://Assets/topDownExplorer-free-sprite-pack/topDownExplorer-spritesheet.png" id="1_op0ag"]
+[ext_resource type="Script" uid="uid://cnj8b6q68my7l" path="res://characters/camper.gd" id="1_rxhnv"]
+[ext_resource type="Script" uid="uid://dpnnfqbwhrrcy" path="res://characters/game_ui.gd" id="3_p0lpg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxhnv"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(240, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0lpg"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(720, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1b21"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(0, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7pe8"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(240, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lcuml"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(480, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7oo3t"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(720, 480, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7v48p"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(0, 720, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1msw0"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(240, 720, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvbrh"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(480, 720, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bmmav"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(720, 720, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwi5t"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(0, 240, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jfj20"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(240, 240, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vone8"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(480, 240, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nledj"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(720, 240, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3tlu"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(0, 0, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3rg7h"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(240, 0, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqqrm"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(720, 0, 240, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c5rj1"]
+atlas = ExtResource("1_op0ag")
+region = Rect2(480, 0, 240, 240)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m0qpv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxhnv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0lpg")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1b21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v7pe8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lcuml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7oo3t")
+}],
+"loop": 1,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7v48p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1msw0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvbrh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bmmav")
+}],
+"loop": 1,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwi5t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jfj20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vone8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nledj")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r3tlu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3rg7h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqqrm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c5rj1")
+}],
+"loop": 1,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_m0qpv"]
+radius = 34.0
+height = 170.0
+
+[node name="Camper" type="CharacterBody2D" unique_id=2146605586]
+scale = Vector2(0.15, 0.15)
+script = ExtResource("1_rxhnv")
+
+[node name="PickupMessage" type="Label" parent="." unique_id=1527292101]
+visible = false
+offset_left = -213.33333
+offset_top = -213.33333
+offset_right = -88.33333
+offset_bottom = -171.33333
+theme_override_font_sizes/font_size = 30
+text = "+1 Wood"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1580291270]
+position = Vector2(-1, -98)
+sprite_frames = SubResource("SpriteFrames_m0qpv")
+animation = &"walk_down"
+autoplay = "idle"
+speed_scale = 0.5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1214399379]
+position = Vector2(-4, -90)
+shape = SubResource("CapsuleShape2D_m0qpv")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1907683210]
+
+[node name="GameUI" type="Control" parent="HUD" unique_id=1517721265]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_p0lpg")
+
+[node name="PauseButton" type="Button" parent="HUD/GameUI" unique_id=1031804330]
+layout_mode = 0
+offset_left = 1100.0
+offset_top = 20.0
+offset_right = 1250.0
+offset_bottom = 60.0
+text = "PAUSE"
+
+[node name="InventoryButton" type="Button" parent="HUD/GameUI" unique_id=1123839635]
+layout_mode = 0
+offset_left = 1100.0
+offset_top = 70.0
+offset_right = 1250.0
+offset_bottom = 110.0
+text = "INVENTORY"
+
+[node name="InventoryPanel" type="Panel" parent="HUD/GameUI" unique_id=2094959767]
+visible = false
+layout_mode = 0
+offset_left = 850.0
+offset_top = 130.0
+offset_right = 1100.0
+offset_bottom = 280.0
+
+[node name="InventoryTitle" type="Label" parent="HUD/GameUI/InventoryPanel" unique_id=436521403]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 111.0
+offset_bottom = 38.0
+text = "INVENTORY"
+
+[node name="FoodLabel" type="Label" parent="HUD/GameUI/InventoryPanel" unique_id=1331866139]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 100.0
+offset_right = 76.0
+offset_bottom = 123.0
+text = "Food: 0"
+
+[node name="WoodLabel" type="Label" parent="HUD/GameUI/InventoryPanel" unique_id=832807390]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 70.0
+offset_right = 40.0
+offset_bottom = 93.0
+text = "Wood: 0"
+
+[node name="PausePanel" type="Panel" parent="HUD/GameUI" unique_id=695783404]
+visible = false
+layout_mode = 0
+offset_left = 440.0
+offset_top = 220.0
+offset_right = 840.0
+offset_bottom = 480.0
+
+[node name="PauseTitle" type="Label" parent="HUD/GameUI/PausePanel" unique_id=836047218]
+custom_maximum_size = Vector2(125, 40)
+layout_mode = 0
+offset_left = -5.0
+offset_top = -23.0
+offset_right = 107.0
+text = "GAME PAUSED"
+
+[node name="ResumeButton" type="Button" parent="HUD/GameUI/PausePanel" unique_id=1332307195]
+layout_mode = 0
+offset_left = 125.0
+offset_top = 80.0
+offset_right = 275.0
+offset_bottom = 120.0
+text = "RESUME"
+
+[node name="ExitButton" type="Button" parent="HUD/GameUI/PausePanel" unique_id=919644137]
+layout_mode = 0
+offset_left = 125.0
+offset_top = 150.0
+offset_right = 275.0
+offset_bottom = 190.0
+text = "EXIT GAME"

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bcthbdwki7lho"]
+
+[ext_resource type="Script" uid="uid://wbgvv3j238mr" path="res://Scenes/wood.gd" id="1_tfydv"]
+[ext_resource type="Texture2D" uid="uid://bos3snk3b4rrb" path="res://Assets/TileMap2.2.0/TileMap2.2.0.png" id="1_wy180"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m0qpv"]
+radius = 7.0
+
+[node name="Wood" type="Area2D" unique_id=640075114]
+script = ExtResource("1_tfydv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1466818362]
+texture = ExtResource("1_wy180")
+region_enabled = true
+region_rect = Rect2(256, 144, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128535146]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_m0qpv")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bat6mextun58w"]
+
+[ext_resource type="Script" uid="uid://bbethji6jwbpf" path="res://Scenes/food.gd" id="1_qly5w"]
+[ext_resource type="Texture2D" uid="uid://c2nf44iew6py6" path="res://Assets/Fantasy Lands Basic Package/Sprites/Icons/Brown Mushroom_icon.png" id="2_k1agc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xfwcl"]
+radius = 4.0
+height = 10.0
+
+[node name="Food" type="Area2D" unique_id=640075114]
+script = ExtResource("1_qly5w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1466818362]
+position = Vector2(0, 1)
+scale = Vector2(1, 1.125)
+texture = ExtResource("2_k1agc")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128535146]
+position = Vector2(-1, 0)
+shape = SubResource("CapsuleShape2D_xfwcl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
