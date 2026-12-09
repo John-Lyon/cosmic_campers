@@ -274,3 +274,43 @@ offset_top = 150.0
 offset_right = 275.0
 offset_bottom = 190.0
 text = "EXIT GAME"
+
+[node name="MoveUpButton" type="Button" parent="HUD/GameUI" unique_id=1677858]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 500.0
+offset_right = 164.0
+offset_bottom = 564.0
+text = "^"
+
+[node name="MoveDownButton" type="Button" parent="HUD/GameUI" unique_id=1643103057]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 630.0
+offset_right = 164.0
+offset_bottom = 694.0
+text = "v"
+
+[node name="MoveLeftButton" type="Button" parent="HUD/GameUI" unique_id=1050917712]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 565.0
+offset_right = 99.0
+offset_bottom = 629.0
+text = "<"
+
+[node name="MoveRightButton" type="Button" parent="HUD/GameUI" unique_id=1510222879]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 565.0
+offset_right = 229.0
+offset_bottom = 629.0
+text = ">"
+
+[node name="InteractButton" type="Button" parent="HUD/GameUI" unique_id=814628092]
+layout_mode = 0
+offset_left = 1090.0
+offset_top = 600.0
+offset_right = 1240.0
+offset_bottom = 680.0
+text = "INTERACT"

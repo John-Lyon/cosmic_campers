@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://c2nf44iew6py6" path="res://Assets/Fantasy Lands Basic Package/Sprites/Icons/Brown Mushroom_icon.png" id="3_x5vpj"]
 [ext_resource type="PackedScene" uid="uid://bcthbdwki7lho" path="res://Scenes/wood.tscn" id="4_a45rl"]
 [ext_resource type="PackedScene" uid="uid://bat6mextun58w" path="res://Scenes/Food.tscn" id="6_jb45x"]
+[ext_resource type="Script" uid="uid://cd7g5gid8xrxd" path="res://Scenes/campfire_area.gd" id="7_508db"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a45rl"]
 texture = ExtResource("1_4e3pi")
@@ -436,6 +437,10 @@ sources/0 = SubResource("TileSetAtlasSource_x5vpj")
 sources/1 = SubResource("TileSetAtlasSource_jb45x")
 sources/2 = SubResource("TileSetAtlasSource_508db")
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_m0qpv"]
+radius = 29.0
+height = 88.0
+
 [node name="Cosmic_campers" type="Node2D" unique_id=2115988503]
 
 [node name="Ground" type="TileMapLayer" parent="." unique_id=203706733]
@@ -447,7 +452,7 @@ tile_map_data = PackedByteArray("AAD0//b/AAAGAAYAAAD0//f/AAADAAYAAAD0//j/AAADAAY
 tile_set = SubResource("TileSet_rrbey")
 
 [node name="Camper" parent="." unique_id=2146605586 instance=ExtResource("3_f8h52")]
-position = Vector2(-183, -124)
+position = Vector2(-183, -93)
 
 [node name="Camera2D" type="Camera2D" parent="Camper" unique_id=1133230570]
 zoom = Vector2(6.4, 6.4)
@@ -481,3 +486,13 @@ position = Vector2(292, -148)
 
 [node name="Food5" parent="." unique_id=500620952 instance=ExtResource("6_jb45x")]
 position = Vector2(7, -214)
+
+[node name="CampfireArea" type="Area2D" parent="." unique_id=1009302599 groups=["campfire"]]
+script = ExtResource("7_508db")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CampfireArea" unique_id=1476751512]
+position = Vector2(-209, -173)
+shape = SubResource("CapsuleShape2D_m0qpv")
+
+[connection signal="body_entered" from="CampfireArea" to="CampfireArea" method="_on_body_entered"]
+[connection signal="body_exited" from="CampfireArea" to="CampfireArea" method="_on_body_exited"]

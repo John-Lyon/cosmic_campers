@@ -61,3 +61,16 @@ func collect_food():
 
 	await get_tree().create_timer(1.5).timeout
 	message.visible = false
+
+func try_interact():
+	var campfire = get_tree().get_first_node_in_group("campfire")
+	if campfire:
+		print("Found the campfire!")
+		campfire.interact()
+	else:
+		print("Could not find the campfire!")
+
+
+func _unhandled_input(event):
+	if event.is_action_pressed("interact") and not event.is_echo():
+		try_interact()

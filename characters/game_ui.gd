@@ -4,6 +4,21 @@ extends Control
 @onready var player = get_parent().get_parent()
 
 func _ready():
+	
+	$InteractButton.pressed.connect(_on_interact_pressed)
+	
+	$MoveUpButton.button_down.connect(_on_up_down)
+	$MoveUpButton.button_up.connect(_on_up_up)
+
+	$MoveDownButton.button_down.connect(_on_down_down)
+	$MoveDownButton.button_up.connect(_on_down_up)
+
+	$MoveLeftButton.button_down.connect(_on_left_down)
+	$MoveLeftButton.button_up.connect(_on_left_up)
+
+	$MoveRightButton.button_down.connect(_on_right_down)
+	$MoveRightButton.button_up.connect(_on_right_up)
+	
 	process_mode = Node.PROCESS_MODE_ALWAYS
 
 	$PauseButton.pressed.connect(toggle_pause)
@@ -50,3 +65,33 @@ func refresh_inventory():
 func exit_game():
 	get_tree().paused = false
 	get_tree().quit()
+
+
+
+func _on_up_down():
+	Input.action_press("move_up")
+
+func _on_up_up():
+	Input.action_release("move_up")
+
+func _on_down_down():
+	Input.action_press("move_down")
+
+func _on_down_up():
+	Input.action_release("move_down")
+
+func _on_left_down():
+	Input.action_press("move_left")
+
+func _on_left_up():
+	Input.action_release("move_left")
+
+func _on_right_down():
+	Input.action_press("move_right")
+
+func _on_right_up():
+	Input.action_release("move_right")
+	
+func _on_interact_pressed():
+	if not get_tree().paused:
+		player.try_interact()
