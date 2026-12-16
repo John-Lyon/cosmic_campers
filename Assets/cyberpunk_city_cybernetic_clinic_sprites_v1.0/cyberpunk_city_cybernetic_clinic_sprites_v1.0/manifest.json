@@ -1,0 +1,737 @@
+{
+  "pack": "Cybernetic Clinic",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    964,
+    1500
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "reclining_medical_chair",
+      "file": "sprites/01_reclining_medical_chair.png",
+      "width": 202,
+      "height": 231,
+      "pivot_pixels": [
+        101,
+        223
+      ],
+      "source_cell": [
+        0,
+        0,
+        275,
+        283
+      ],
+      "source_trim": [
+        57,
+        59,
+        243,
+        274
+      ],
+      "sha256": "6499705c4d301bf9ebbc5abe1adb5a37c961ff75e851085e910f6e618bd64deb",
+      "atlas_rect": [
+        19,
+        9,
+        202,
+        231
+      ]
+    },
+    {
+      "id": 2,
+      "name": "diagnostic_console",
+      "file": "sprites/02_diagnostic_console.png",
+      "width": 174,
+      "height": 237,
+      "pivot_pixels": [
+        87,
+        229
+      ],
+      "source_cell": [
+        275,
+        0,
+        511,
+        293
+      ],
+      "source_trim": [
+        32,
+        53,
+        190,
+        274
+      ],
+      "sha256": "1399adc45653ab6b769208f7e7231a4e34032f575fe889a759841b7e7ff117e2",
+      "atlas_rect": [
+        274,
+        6,
+        174,
+        237
+      ]
+    },
+    {
+      "id": 3,
+      "name": "medical_supply_cabinet",
+      "file": "sprites/03_medical_supply_cabinet.png",
+      "width": 160,
+      "height": 250,
+      "pivot_pixels": [
+        80,
+        242
+      ],
+      "source_cell": [
+        511,
+        0,
+        731,
+        293
+      ],
+      "source_trim": [
+        47,
+        41,
+        191,
+        275
+      ],
+      "sha256": "9ca2d8d7d6e9f862915c2cf4f7da3c80074510fc86929f19ab6048ea137e6f0b",
+      "atlas_rect": [
+        522,
+        0,
+        160,
+        250
+      ]
+    },
+    {
+      "id": 4,
+      "name": "examination_table",
+      "file": "sprites/04_examination_table.png",
+      "width": 238,
+      "height": 193,
+      "pivot_pixels": [
+        119,
+        185
+      ],
+      "source_cell": [
+        731,
+        0,
+        1024,
+        283
+      ],
+      "source_trim": [
+        30,
+        91,
+        252,
+        268
+      ],
+      "sha256": "34a88c254bedd6dfa15c497eaf283dccd81b939439183e30aaa430767ad5c1c3",
+      "atlas_rect": [
+        724,
+        28,
+        238,
+        193
+      ]
+    },
+    {
+      "id": 5,
+      "name": "surgical_robot_arm_on_base",
+      "file": "sprites/05_surgical_robot_arm_on_base.png",
+      "width": 203,
+      "height": 244,
+      "pivot_pixels": [
+        101,
+        236
+      ],
+      "source_cell": [
+        0,
+        283,
+        270,
+        529
+      ],
+      "source_trim": [
+        51,
+        8,
+        238,
+        236
+      ],
+      "sha256": "f3c439bba0b2e66d508a48ae1e42212666ae7544fd1ed60a897d508d1f9cd934",
+      "atlas_rect": [
+        19,
+        253,
+        203,
+        244
+      ]
+    },
+    {
+      "id": 6,
+      "name": "instrument_tray",
+      "file": "sprites/06_instrument_tray.png",
+      "width": 186,
+      "height": 213,
+      "pivot_pixels": [
+        93,
+        205
+      ],
+      "source_cell": [
+        270,
+        293,
+        530,
+        524
+      ],
+      "source_trim": [
+        33,
+        19,
+        203,
+        216
+      ],
+      "sha256": "e3ca82f52adbe6c77f3e31eca4c5d119442c3e7289118ec16ad7d9c902377955",
+      "atlas_rect": [
+        268,
+        268,
+        186,
+        213
+      ]
+    },
+    {
+      "id": 7,
+      "name": "prosthetic_hand_on_stand",
+      "file": "sprites/07_prosthetic_hand_on_stand.png",
+      "width": 101,
+      "height": 220,
+      "pivot_pixels": [
+        50,
+        212
+      ],
+      "source_cell": [
+        530,
+        293,
+        756,
+        537
+      ],
+      "source_trim": [
+        57,
+        17,
+        142,
+        221
+      ],
+      "sha256": "0c40a2cb88343bbbfa60f0be2479d3c367e619fa108181b9afeee9432345c669",
+      "atlas_rect": [
+        552,
+        265,
+        101,
+        220
+      ]
+    },
+    {
+      "id": 8,
+      "name": "prosthetic_leg_on_stand",
+      "file": "sprites/08_prosthetic_leg_on_stand.png",
+      "width": 100,
+      "height": 237,
+      "pivot_pixels": [
+        50,
+        229
+      ],
+      "source_cell": [
+        756,
+        283,
+        1024,
+        539
+      ],
+      "source_trim": [
+        84,
+        14,
+        168,
+        235
+      ],
+      "sha256": "ea7c0bd235a1d46f8c81ae54d9b061d4b0808d8c02551fa14cec9fce063933df",
+      "atlas_rect": [
+        793,
+        256,
+        100,
+        237
+      ]
+    },
+    {
+      "id": 9,
+      "name": "scanner_arch_on_base",
+      "file": "sprites/09_scanner_arch_on_base.png",
+      "width": 241,
+      "height": 242,
+      "pivot_pixels": [
+        120,
+        234
+      ],
+      "source_cell": [
+        0,
+        529,
+        289,
+        780
+      ],
+      "source_trim": [
+        34,
+        10,
+        259,
+        236
+      ],
+      "sha256": "164e790aa60a62153fa4fd14d4a9e95b1b659261daeb9f0f21721e89ce7d4408",
+      "atlas_rect": [
+        0,
+        504,
+        241,
+        242
+      ]
+    },
+    {
+      "id": 10,
+      "name": "wall_monitor_on_freestanding_mount",
+      "file": "sprites/10_wall_monitor_on_freestanding_mount.png",
+      "width": 165,
+      "height": 241,
+      "pivot_pixels": [
+        82,
+        233
+      ],
+      "source_cell": [
+        289,
+        524,
+        509,
+        773
+      ],
+      "source_trim": [
+        31,
+        15,
+        180,
+        240
+      ],
+      "sha256": "7c8f38206337c0e975f67717e357fd4a03b6d696872f45ddf965fb481733e923",
+      "atlas_rect": [
+        279,
+        504,
+        165,
+        241
+      ]
+    },
+    {
+      "id": 11,
+      "name": "medicine_vial_cluster",
+      "file": "sprites/11_medicine_vial_cluster.png",
+      "width": 185,
+      "height": 209,
+      "pivot_pixels": [
+        92,
+        201
+      ],
+      "source_cell": [
+        509,
+        537,
+        750,
+        785
+      ],
+      "source_trim": [
+        41,
+        23,
+        210,
+        216
+      ],
+      "sha256": "b2286b5ad558aa3eddd0c5a4f7ef9f56c1baa6dfcfbfd09b239bfc1ce1b52795",
+      "atlas_rect": [
+        510,
+        520,
+        185,
+        209
+      ]
+    },
+    {
+      "id": 12,
+      "name": "medical_cooler",
+      "file": "sprites/12_medical_cooler.png",
+      "width": 212,
+      "height": 197,
+      "pivot_pixels": [
+        106,
+        189
+      ],
+      "source_cell": [
+        750,
+        539,
+        1024,
+        762
+      ],
+      "source_trim": [
+        32,
+        22,
+        228,
+        203
+      ],
+      "sha256": "797d9ffb0013e078a5b695a4d4c9d460c43f90f090a896f4c39d8e5e7ca804cf",
+      "atlas_rect": [
+        737,
+        526,
+        212,
+        197
+      ]
+    },
+    {
+      "id": 13,
+      "name": "rolling_stool",
+      "file": "sprites/13_rolling_stool.png",
+      "width": 182,
+      "height": 220,
+      "pivot_pixels": [
+        91,
+        212
+      ],
+      "source_cell": [
+        0,
+        780,
+        260,
+        1012
+      ],
+      "source_trim": [
+        57,
+        16,
+        223,
+        220
+      ],
+      "sha256": "7132f7758460c6ea5ddd2dc11d19196107f859e562e7fb08e0d7e386f38cf72d",
+      "atlas_rect": [
+        29,
+        765,
+        182,
+        220
+      ]
+    },
+    {
+      "id": 14,
+      "name": "privacy_screen",
+      "file": "sprites/14_privacy_screen.png",
+      "width": 200,
+      "height": 226,
+      "pivot_pixels": [
+        100,
+        218
+      ],
+      "source_cell": [
+        260,
+        773,
+        511,
+        1009
+      ],
+      "source_trim": [
+        37,
+        11,
+        221,
+        221
+      ],
+      "sha256": "9b91efa7ae53fb41d7fd3ea6cbd357534914b42bde1151647faa7cd525c6898a",
+      "atlas_rect": [
+        261,
+        762,
+        200,
+        226
+      ]
+    },
+    {
+      "id": 15,
+      "name": "sterile_storage_case",
+      "file": "sprites/15_sterile_storage_case.png",
+      "width": 210,
+      "height": 188,
+      "pivot_pixels": [
+        105,
+        180
+      ],
+      "source_cell": [
+        511,
+        785,
+        774,
+        1008
+      ],
+      "source_trim": [
+        31,
+        32,
+        225,
+        204
+      ],
+      "sha256": "0312ad845ede9b21756600ab79c49d2d9a3bd1b4ca9c3997a71cfe7f027ece41",
+      "atlas_rect": [
+        497,
+        781,
+        210,
+        188
+      ]
+    },
+    {
+      "id": 16,
+      "name": "charging_pedestal",
+      "file": "sprites/16_charging_pedestal.png",
+      "width": 161,
+      "height": 227,
+      "pivot_pixels": [
+        80,
+        219
+      ],
+      "source_cell": [
+        774,
+        762,
+        1024,
+        1022
+      ],
+      "source_trim": [
+        39,
+        21,
+        184,
+        232
+      ],
+      "sha256": "996104c3f9272f9186ba0887b84dd69952e002b8b816ba4008380613ed0dfde8",
+      "atlas_rect": [
+        763,
+        761,
+        161,
+        227
+      ]
+    },
+    {
+      "id": 17,
+      "name": "medical_service_drone",
+      "file": "sprites/17_medical_service_drone.png",
+      "width": 238,
+      "height": 211,
+      "pivot_pixels": [
+        119,
+        203
+      ],
+      "source_cell": [
+        0,
+        1012,
+        285,
+        1249
+      ],
+      "source_trim": [
+        34,
+        13,
+        256,
+        208
+      ],
+      "sha256": "dfec29c49d22c4adfc2fbc10c8bcff6f7248f61ea02234f10b3612b7b6bc43b8",
+      "atlas_rect": [
+        1,
+        1019,
+        238,
+        211
+      ]
+    },
+    {
+      "id": 18,
+      "name": "handwash_sink",
+      "file": "sprites/18_handwash_sink.png",
+      "width": 162,
+      "height": 224,
+      "pivot_pixels": [
+        81,
+        216
+      ],
+      "source_cell": [
+        285,
+        1009,
+        510,
+        1243
+      ],
+      "source_trim": [
+        28,
+        14,
+        174,
+        222
+      ],
+      "sha256": "f21ef5d28e626b6aa27d98f5c970c3a61fd36aa8feed57bcb146d5844c7dfb09",
+      "atlas_rect": [
+        280,
+        1013,
+        162,
+        224
+      ]
+    },
+    {
+      "id": 19,
+      "name": "biohazard_bin",
+      "file": "sprites/19_biohazard_bin.png",
+      "width": 158,
+      "height": 213,
+      "pivot_pixels": [
+        79,
+        205
+      ],
+      "source_cell": [
+        510,
+        1008,
+        736,
+        1233
+      ],
+      "source_trim": [
+        51,
+        18,
+        193,
+        215
+      ],
+      "sha256": "70ab7fce91e5f84691d7328337ef4c392a93743d4da5e3631e1fb3e0a8db41ca",
+      "atlas_rect": [
+        523,
+        1018,
+        158,
+        213
+      ]
+    },
+    {
+      "id": 20,
+      "name": "sealed_bandage_pack",
+      "file": "sprites/20_sealed_bandage_pack.png",
+      "width": 235,
+      "height": 173,
+      "pivot_pixels": [
+        117,
+        165
+      ],
+      "source_cell": [
+        736,
+        1022,
+        1024,
+        1228
+      ],
+      "source_trim": [
+        33,
+        29,
+        252,
+        186
+      ],
+      "sha256": "94ad708296645b59f4056d9bbcd5d751412eb7bd84486392f892c578c8966385",
+      "atlas_rect": [
+        726,
+        1038,
+        235,
+        173
+      ]
+    },
+    {
+      "id": 21,
+      "name": "portable_scanner",
+      "file": "sprites/21_portable_scanner.png",
+      "width": 165,
+      "height": 195,
+      "pivot_pixels": [
+        82,
+        187
+      ],
+      "source_cell": [
+        0,
+        1249,
+        253,
+        1536
+      ],
+      "source_trim": [
+        70,
+        29,
+        219,
+        208
+      ],
+      "sha256": "536be01c9de4d6665c8a67b538499fbbb952849b55a6778b532ac3d4a09e0168",
+      "atlas_rect": [
+        38,
+        1277,
+        165,
+        195
+      ]
+    },
+    {
+      "id": 22,
+      "name": "precision_tool_kit",
+      "file": "sprites/22_precision_tool_kit.png",
+      "width": 223,
+      "height": 226,
+      "pivot_pixels": [
+        111,
+        218
+      ],
+      "source_cell": [
+        253,
+        1243,
+        540,
+        1536
+      ],
+      "source_trim": [
+        35,
+        13,
+        242,
+        223
+      ],
+      "sha256": "809a0e53b1b2558a54adb30f86fc78592740145c7932de6c487ea4f6a10a587d",
+      "atlas_rect": [
+        250,
+        1262,
+        223,
+        226
+      ]
+    },
+    {
+      "id": 23,
+      "name": "oxygen_cylinder",
+      "file": "sprites/23_oxygen_cylinder.png",
+      "width": 100,
+      "height": 243,
+      "pivot_pixels": [
+        50,
+        235
+      ],
+      "source_cell": [
+        540,
+        1233,
+        734,
+        1536
+      ],
+      "source_trim": [
+        46,
+        11,
+        130,
+        238
+      ],
+      "sha256": "ff0ac2ddea1cb694e992598333aacb05a34a530c2d76a95262ab9a802fa2d742",
+      "atlas_rect": [
+        552,
+        1253,
+        100,
+        243
+      ]
+    },
+    {
+      "id": 24,
+      "name": "emergency_lamp",
+      "file": "sprites/24_emergency_lamp.png",
+      "width": 179,
+      "height": 239,
+      "pivot_pixels": [
+        89,
+        231
+      ],
+      "source_cell": [
+        734,
+        1228,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        63,
+        19,
+        226,
+        242
+      ],
+      "sha256": "1da08736da56ae6424e3d21db394a025c1f64e27d0b5c140685a1802fe875829",
+      "atlas_rect": [
+        754,
+        1255,
+        179,
+        239
+      ]
+    }
+  ]
+}

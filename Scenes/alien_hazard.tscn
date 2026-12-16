@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://q8csklelf0"]
+
+[ext_resource type="Texture2D" uid="uid://dxndtgq0q61s2" path="res://Assets/Ninja Adventure - Asset Pack/Ninja Adventure - Asset Pack/Actor/Character/DemonGreen/SpriteSheet.png" id="1_lrepd"]
+[ext_resource type="Script" uid="uid://xfnw7a50n04p" path="res://Scripts/alien_hazard.gd" id="1_omfop"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omfop"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g16en"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j647j"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uiwls"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tors3"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijgx3"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iaoh3"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmfe6"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjumo"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hq6yo"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vaijc"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_co45f"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vy0uk"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_taa6h"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y54b8"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xg5ar"]
+atlas = ExtResource("1_lrepd")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_crdbo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omfop")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g16en")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j647j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uiwls")
+}],
+"loop": 1,
+"name": &"Alien Down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tors3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijgx3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iaoh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fmfe6")
+}],
+"loop": 1,
+"name": &"Alien Left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjumo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hq6yo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vaijc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_co45f")
+}],
+"loop": 1,
+"name": &"Alien Right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vy0uk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_taa6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y54b8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xg5ar")
+}],
+"loop": 1,
+"name": &"Alien Up",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_idlit"]
+radius = 10.049875
+
+[node name="Alien Hazard" type="Area2D" unique_id=1000579093]
+script = ExtResource("1_omfop")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=418424511]
+sprite_frames = SubResource("SpriteFrames_crdbo")
+animation = &"Alien Down"
+frame = 2
+frame_progress = 0.45706964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1493020998]
+shape = SubResource("CircleShape2D_idlit")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

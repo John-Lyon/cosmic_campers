@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bat6mextun58w"]
 
-[ext_resource type="Script" uid="uid://bbethji6jwbpf" path="res://Scenes/food.gd" id="1_qly5w"]
+[ext_resource type="Script" uid="uid://bbethji6jwbpf" path="res://Scripts/food.gd" id="1_qly5w"]
 [ext_resource type="Texture2D" uid="uid://c2nf44iew6py6" path="res://Assets/Fantasy Lands Basic Package/Sprites/Icons/Brown Mushroom_icon.png" id="2_k1agc"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xfwcl"]

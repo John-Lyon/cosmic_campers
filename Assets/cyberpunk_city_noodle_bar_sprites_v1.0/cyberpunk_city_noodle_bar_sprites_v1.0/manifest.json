@@ -1,0 +1,737 @@
+{
+  "pack": "Noodle Bar",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    980,
+    1554
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "noodle_bar_counter",
+      "file": "sprites/01_noodle_bar_counter.png",
+      "width": 228,
+      "height": 256,
+      "pivot_pixels": [
+        114,
+        248
+      ],
+      "source_cell": [
+        0,
+        0,
+        289,
+        306
+      ],
+      "source_trim": [
+        48,
+        35,
+        260,
+        275
+      ],
+      "sha256": "1d65541dc217fdae54e9a60b6c46e59ab6ec13dfbab711cd6ac0c84176c62c34",
+      "atlas_rect": [
+        8,
+        1,
+        228,
+        256
+      ]
+    },
+    {
+      "id": 2,
+      "name": "metal_dining_table",
+      "file": "sprites/02_metal_dining_table.png",
+      "width": 219,
+      "height": 176,
+      "pivot_pixels": [
+        109,
+        168
+      ],
+      "source_cell": [
+        289,
+        0,
+        569,
+        302
+      ],
+      "source_trim": [
+        29,
+        100,
+        232,
+        260
+      ],
+      "sha256": "47b008be029ec55f6cba92fcb5a3aa1957c6539678e37d6dfcda11921d01838f",
+      "atlas_rect": [
+        258,
+        41,
+        219,
+        176
+      ]
+    },
+    {
+      "id": 3,
+      "name": "bar_stool",
+      "file": "sprites/03_bar_stool.png",
+      "width": 98,
+      "height": 167,
+      "pivot_pixels": [
+        49,
+        159
+      ],
+      "source_cell": [
+        569,
+        0,
+        770,
+        310
+      ],
+      "source_trim": [
+        50,
+        107,
+        132,
+        258
+      ],
+      "sha256": "caca53c69f54986ea6e2d2d258a103f68fc240bee218c3d800ca28581afc217a",
+      "atlas_rect": [
+        563,
+        46,
+        98,
+        167
+      ]
+    },
+    {
+      "id": 4,
+      "name": "kitchen_refrigerator",
+      "file": "sprites/04_kitchen_refrigerator.png",
+      "width": 149,
+      "height": 236,
+      "pivot_pixels": [
+        74,
+        228
+      ],
+      "source_cell": [
+        770,
+        0,
+        1024,
+        294
+      ],
+      "source_trim": [
+        69,
+        48,
+        202,
+        268
+      ],
+      "sha256": "fe3efbde1d80456836ef57c6304c37b8f71fef42b64ff31a674035b1a2e9ee30",
+      "atlas_rect": [
+        783,
+        11,
+        149,
+        236
+      ]
+    },
+    {
+      "id": 5,
+      "name": "induction_cooktop",
+      "file": "sprites/05_induction_cooktop.png",
+      "width": 219,
+      "height": 176,
+      "pivot_pixels": [
+        109,
+        168
+      ],
+      "source_cell": [
+        0,
+        306,
+        293,
+        536
+      ],
+      "source_trim": [
+        50,
+        31,
+        253,
+        191
+      ],
+      "sha256": "bc2e3b4515d3cc1c11fa206130e97db91bbd2548caeef41c77e96bde558a2fa7",
+      "atlas_rect": [
+        13,
+        300,
+        219,
+        176
+      ]
+    },
+    {
+      "id": 6,
+      "name": "stock_pot",
+      "file": "sprites/06_stock_pot.png",
+      "width": 176,
+      "height": 168,
+      "pivot_pixels": [
+        88,
+        160
+      ],
+      "source_cell": [
+        293,
+        302,
+        538,
+        548
+      ],
+      "source_trim": [
+        41,
+        42,
+        201,
+        194
+      ],
+      "sha256": "50b08c26f364c4b09a3ecd7531f59a318109ecfeb4b2499eeae233000eb72bdd",
+      "atlas_rect": [
+        279,
+        304,
+        176,
+        168
+      ]
+    },
+    {
+      "id": 7,
+      "name": "noodle_bowl",
+      "file": "sprites/07_noodle_bowl.png",
+      "width": 175,
+      "height": 146,
+      "pivot_pixels": [
+        87,
+        138
+      ],
+      "source_cell": [
+        538,
+        310,
+        799,
+        520
+      ],
+      "source_trim": [
+        45,
+        53,
+        204,
+        183
+      ],
+      "sha256": "94097b38ab37f4aad1d2297cb20c6fc90867459836d0c2106abe830068709940",
+      "atlas_rect": [
+        525,
+        315,
+        175,
+        146
+      ]
+    },
+    {
+      "id": 8,
+      "name": "chopstick_holder",
+      "file": "sprites/08_chopstick_holder.png",
+      "width": 103,
+      "height": 195,
+      "pivot_pixels": [
+        51,
+        187
+      ],
+      "source_cell": [
+        799,
+        294,
+        1024,
+        532
+      ],
+      "source_trim": [
+        58,
+        27,
+        145,
+        206
+      ],
+      "sha256": "6669e047031da9c3673a51c2356e4565d879ce673bd557af42c516499624611c",
+      "atlas_rect": [
+        806,
+        291,
+        103,
+        195
+      ]
+    },
+    {
+      "id": 9,
+      "name": "condiment_bottle_cluster",
+      "file": "sprites/09_condiment_bottle_cluster.png",
+      "width": 205,
+      "height": 191,
+      "pivot_pixels": [
+        102,
+        183
+      ],
+      "source_cell": [
+        0,
+        536,
+        289,
+        795
+      ],
+      "source_trim": [
+        59,
+        39,
+        248,
+        214
+      ],
+      "sha256": "0684e84ddac3acf95ca827347e5948a836998f853d91d799485def0f4664c7c7",
+      "atlas_rect": [
+        20,
+        552,
+        205,
+        191
+      ]
+    },
+    {
+      "id": 10,
+      "name": "ceramic_teapot",
+      "file": "sprites/10_ceramic_teapot.png",
+      "width": 182,
+      "height": 149,
+      "pivot_pixels": [
+        91,
+        141
+      ],
+      "source_cell": [
+        289,
+        548,
+        548,
+        778
+      ],
+      "source_trim": [
+        41,
+        53,
+        207,
+        186
+      ],
+      "sha256": "5e45725cfd58544dfa5158996387d5cb9a69c480913b878cbc2694bb5d80c910",
+      "atlas_rect": [
+        276,
+        573,
+        182,
+        149
+      ]
+    },
+    {
+      "id": 11,
+      "name": "drink_dispenser",
+      "file": "sprites/11_drink_dispenser.png",
+      "width": 132,
+      "height": 232,
+      "pivot_pixels": [
+        66,
+        224
+      ],
+      "source_cell": [
+        548,
+        520,
+        757,
+        788
+      ],
+      "source_trim": [
+        53,
+        27,
+        169,
+        243
+      ],
+      "sha256": "16e06acfc45718d29c72518249851776d9d6cf5b121d514dea1bde91457ce584",
+      "atlas_rect": [
+        546,
+        531,
+        132,
+        232
+      ]
+    },
+    {
+      "id": 12,
+      "name": "dumpling_steamer",
+      "file": "sprites/12_dumpling_steamer.png",
+      "width": 202,
+      "height": 209,
+      "pivot_pixels": [
+        101,
+        201
+      ],
+      "source_cell": [
+        757,
+        532,
+        1024,
+        790
+      ],
+      "source_trim": [
+        42,
+        31,
+        228,
+        224
+      ],
+      "sha256": "1b8a1a6a83b959a6359b449f65b02a903bb41cfb8a673e29ab1b2b8b2bbb740f",
+      "atlas_rect": [
+        756,
+        543,
+        202,
+        209
+      ]
+    },
+    {
+      "id": 13,
+      "name": "tray_of_bao_buns",
+      "file": "sprites/13_tray_of_bao_buns.png",
+      "width": 222,
+      "height": 167,
+      "pivot_pixels": [
+        111,
+        159
+      ],
+      "source_cell": [
+        0,
+        795,
+        278,
+        1018
+      ],
+      "source_trim": [
+        48,
+        44,
+        254,
+        195
+      ],
+      "sha256": "0246b6dd771f456da3508c7cee7c1c69bb3621cc4f3d2b49783d4f30f6595086",
+      "atlas_rect": [
+        11,
+        823,
+        222,
+        167
+      ]
+    },
+    {
+      "id": 14,
+      "name": "hanging_pan_rack",
+      "file": "sprites/14_hanging_pan_rack.png",
+      "width": 206,
+      "height": 192,
+      "pivot_pixels": [
+        103,
+        184
+      ],
+      "source_cell": [
+        278,
+        778,
+        512,
+        1047
+      ],
+      "source_trim": [
+        25,
+        43,
+        215,
+        219
+      ],
+      "sha256": "c378e566b7c98e1050a90a9dd4cefeecff223c79c9463f73c9580b323294cdc2",
+      "atlas_rect": [
+        264,
+        810,
+        206,
+        192
+      ]
+    },
+    {
+      "id": 15,
+      "name": "food_preparation_bench",
+      "file": "sprites/15_food_preparation_bench.png",
+      "width": 245,
+      "height": 229,
+      "pivot_pixels": [
+        122,
+        221
+      ],
+      "source_cell": [
+        512,
+        788,
+        786,
+        1044
+      ],
+      "source_trim": [
+        19,
+        25,
+        248,
+        238
+      ],
+      "sha256": "36376f9e759e36e3f1a3fb480d256d338b22842f99620f4980e78b3654679d91",
+      "atlas_rect": [
+        490,
+        792,
+        245,
+        229
+      ]
+    },
+    {
+      "id": 16,
+      "name": "cashier_terminal",
+      "file": "sprites/16_cashier_terminal.png",
+      "width": 181,
+      "height": 189,
+      "pivot_pixels": [
+        90,
+        181
+      ],
+      "source_cell": [
+        786,
+        790,
+        1024,
+        1032
+      ],
+      "source_trim": [
+        28,
+        34,
+        193,
+        207
+      ],
+      "sha256": "a599bdb6d42fa28975847a91c82e43705e3aa5ebf5169ecb5c9b3189e095bc25",
+      "atlas_rect": [
+        767,
+        812,
+        181,
+        189
+      ]
+    },
+    {
+      "id": 17,
+      "name": "menu_display_on_stand_without_text",
+      "file": "sprites/17_menu_display_on_stand_without_text.png",
+      "width": 130,
+      "height": 207,
+      "pivot_pixels": [
+        65,
+        199
+      ],
+      "source_cell": [
+        0,
+        1018,
+        241,
+        1258
+      ],
+      "source_trim": [
+        76,
+        28,
+        190,
+        219
+      ],
+      "sha256": "7e88bd3aa3f8d879de329b39342d4b03d4d43fd83d50f1a2144a5b269cd9d729",
+      "atlas_rect": [
+        57,
+        1062,
+        130,
+        207
+      ]
+    },
+    {
+      "id": 18,
+      "name": "metal_food_tray",
+      "file": "sprites/18_metal_food_tray.png",
+      "width": 212,
+      "height": 136,
+      "pivot_pixels": [
+        106,
+        128
+      ],
+      "source_cell": [
+        241,
+        1047,
+        518,
+        1255
+      ],
+      "source_trim": [
+        50,
+        51,
+        246,
+        171
+      ],
+      "sha256": "4d11e0871503147baa324c9ca683b0a9c60b7e4da0a3f8bc62ccfd660770c60c",
+      "atlas_rect": [
+        261,
+        1097,
+        212,
+        136
+      ]
+    },
+    {
+      "id": 19,
+      "name": "stacked_bowl_rack",
+      "file": "sprites/19_stacked_bowl_rack.png",
+      "width": 200,
+      "height": 204,
+      "pivot_pixels": [
+        100,
+        196
+      ],
+      "source_cell": [
+        518,
+        1044,
+        766,
+        1261
+      ],
+      "source_trim": [
+        33,
+        16,
+        217,
+        204
+      ],
+      "sha256": "ad6a9a9739582d3d89de634b0343960e3b7909242db746bc77ab332e7f02164f",
+      "atlas_rect": [
+        512,
+        1063,
+        200,
+        204
+      ]
+    },
+    {
+      "id": 20,
+      "name": "ingredient_crate",
+      "file": "sprites/20_ingredient_crate.png",
+      "width": 204,
+      "height": 179,
+      "pivot_pixels": [
+        102,
+        171
+      ],
+      "source_cell": [
+        766,
+        1032,
+        1024,
+        1239
+      ],
+      "source_trim": [
+        31,
+        36,
+        219,
+        199
+      ],
+      "sha256": "ad673c8d533ec49806a7a997c7642373626262cc06d16c53eaf44d5edf69bfda",
+      "atlas_rect": [
+        755,
+        1076,
+        204,
+        179
+      ]
+    },
+    {
+      "id": 21,
+      "name": "waste_bin",
+      "file": "sprites/21_waste_bin.png",
+      "width": 148,
+      "height": 218,
+      "pivot_pixels": [
+        74,
+        210
+      ],
+      "source_cell": [
+        0,
+        1258,
+        267,
+        1536
+      ],
+      "source_trim": [
+        73,
+        21,
+        205,
+        223
+      ],
+      "sha256": "7f689b3c624af308b7aa8ddcf0f3c6326eec394e2b766b8ba70a794335340519",
+      "atlas_rect": [
+        48,
+        1315,
+        148,
+        218
+      ]
+    },
+    {
+      "id": 22,
+      "name": "water_pitcher",
+      "file": "sprites/22_water_pitcher.png",
+      "width": 146,
+      "height": 191,
+      "pivot_pixels": [
+        73,
+        183
+      ],
+      "source_cell": [
+        267,
+        1255,
+        506,
+        1536
+      ],
+      "source_trim": [
+        63,
+        37,
+        193,
+        212
+      ],
+      "sha256": "cfae92b9a3feccb4100efc5f8928e991ca27fa04b618528ebf279aa278049cf7",
+      "atlas_rect": [
+        294,
+        1329,
+        146,
+        191
+      ]
+    },
+    {
+      "id": 23,
+      "name": "small_aquarium_on_cabinet",
+      "file": "sprites/23_small_aquarium_on_cabinet.png",
+      "width": 188,
+      "height": 230,
+      "pivot_pixels": [
+        94,
+        222
+      ],
+      "source_cell": [
+        506,
+        1261,
+        776,
+        1536
+      ],
+      "source_trim": [
+        48,
+        13,
+        220,
+        227
+      ],
+      "sha256": "9dd9939c9792651138866178a4a9822859bc9ce2a90ddce78babd4b4b2eb1440",
+      "atlas_rect": [
+        518,
+        1309,
+        188,
+        230
+      ]
+    },
+    {
+      "id": 24,
+      "name": "service_robot",
+      "file": "sprites/24_service_robot.png",
+      "width": 156,
+      "height": 259,
+      "pivot_pixels": [
+        78,
+        251
+      ],
+      "source_cell": [
+        776,
+        1239,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        50,
+        10,
+        190,
+        253
+      ],
+      "sha256": "0575c39f5c8b991a206b70abc8b3a5163cd280eaa7a5a4321da2b5eba31eb32a",
+      "atlas_rect": [
+        779,
+        1295,
+        156,
+        259
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+  "pack": "Cyberpunk City Foundations",
+  "version": "1.0",
+  "count": 51,
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "tile_grid": [
+    128,
+    64
+  ],
+  "tile_canvas": [
+    132,
+    196
+  ],
+  "world_origin_pixels": [
+    66,
+    130
+  ],
+  "wall_height": 128,
+  "projection": {
+    "screen_x": "64*(u-v)",
+    "screen_y": "32*(u+v)"
+  },
+  "placement_formula": {
+    "screen_x": "origin_x + 64*(u - v)",
+    "screen_y": "origin_y + 32*(u + v)",
+    "image_left": "screen_x - 66",
+    "image_top": "screen_y - 130"
+  },
+  "atlas_size": [
+    924,
+    1568
+  ],
+  "notes": "Shared geometry and anchors are exact. Every floor tile has a thin dark outline, so the grid stays visible. Material patterns are decorative and not guaranteed edge-seamless; no autotile rules. Doorways and arches have transparent openings. Fence and gate pieces span one grid edge. Prop sprites are separate free packs; furnished examples are rendered previews only.",
+  "assets": [
+    {
+      "name": "floor_timber_clean",
+      "file": "tiles/floor_timber_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        0,
+        0,
+        132,
+        196
+      ],
+      "sha256": "ec2c4929c17a479aa54600d5d513f44da61b309366cf228ea60415b9d36fcce9"
+    },
+    {
+      "name": "floor_timber_aged",
+      "file": "tiles/floor_timber_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        132,
+        0,
+        132,
+        196
+      ],
+      "sha256": "8271e6853c53b3743f04545c628d763475b8fc0c2735fd0129b605eda46790d8"
+    },
+    {
+      "name": "floor_timber_cracked",
+      "file": "tiles/floor_timber_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        264,
+        0,
+        132,
+        196
+      ],
+      "sha256": "b0e60a763bbe464d56f4eb25e7022a6f032110dbbda192908f3f32890b1b74f3"
+    },
+    {
+      "name": "floor_timber_stained",
+      "file": "tiles/floor_timber_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        396,
+        0,
+        132,
+        196
+      ],
+      "sha256": "b74d0ce63cb8e501b9aa42ef7f079dce12ec38c3dd807afcebcd8cdc05ebc9f5"
+    },
+    {
+      "name": "floor_stone_clean",
+      "file": "tiles/floor_stone_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        528,
+        0,
+        132,
+        196
+      ],
+      "sha256": "ac9833a0e81ef94b2061b142e9b83e7764489b5a56caded33719d2281c3cd530"
+    },
+    {
+      "name": "floor_stone_aged",
+      "file": "tiles/floor_stone_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        660,
+        0,
+        132,
+        196
+      ],
+      "sha256": "64de8f8bfecf63dcd55c88192a4369a9f120b9c5fc470e9e23fda2eadc8d6d53"
+    },
+    {
+      "name": "floor_stone_cracked",
+      "file": "tiles/floor_stone_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        792,
+        0,
+        132,
+        196
+      ],
+      "sha256": "ada81461a3a5d30eee80452758e271349b15f9153826ae0c746afd30929104c3"
+    },
+    {
+      "name": "floor_stone_stained",
+      "file": "tiles/floor_stone_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        0,
+        196,
+        132,
+        196
+      ],
+      "sha256": "38fff0b4581a131b3ff201b02b1ad46fd63543d32112205a76272ec5bb85d2e2"
+    },
+    {
+      "name": "floor_tile_clean",
+      "file": "tiles/floor_tile_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        132,
+        196,
+        132,
+        196
+      ],
+      "sha256": "433a14558dda03449034cbd56a34a340cde5fa4895574fba45e68927d5ea8a12"
+    },
+    {
+      "name": "floor_tile_aged",
+      "file": "tiles/floor_tile_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        264,
+        196,
+        132,
+        196
+      ],
+      "sha256": "ef3ffe5f74b6651d1ec94a676bd86e9afc259815cda0c0905455f877a5782d6a"
+    },
+    {
+      "name": "floor_tile_cracked",
+      "file": "tiles/floor_tile_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        396,
+        196,
+        132,
+        196
+      ],
+      "sha256": "6051873c5f7aa460806075e42215b29556c24dc09fdf78f0a2ccac886e31cffe"
+    },
+    {
+      "name": "floor_tile_stained",
+      "file": "tiles/floor_tile_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        528,
+        196,
+        132,
+        196
+      ],
+      "sha256": "38d5cb49f59e5672243a396fc8f865adca4ae5b8c1c5452891e50c6269ada6e4"
+    },
+    {
+      "name": "floor_grass_clean",
+      "file": "tiles/floor_grass_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        660,
+        196,
+        132,
+        196
+      ],
+      "sha256": "376175f9d55a847649b59f58fa648d6800d37acabca7a4a21366b5988b6a1db5"
+    },
+    {
+      "name": "floor_grass_aged",
+      "file": "tiles/floor_grass_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        792,
+        196,
+        132,
+        196
+      ],
+      "sha256": "e9c5a53452ad7cdec7017a24d423bdb3a722cabbe41bbd5824ca70ffa5767537"
+    },
+    {
+      "name": "floor_grass_cracked",
+      "file": "tiles/floor_grass_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        0,
+        392,
+        132,
+        196
+      ],
+      "sha256": "150b530958044daeb4cb6c9cd49ac1e6a2a64e869710b193f0316593feabb29f"
+    },
+    {
+      "name": "floor_grass_stained",
+      "file": "tiles/floor_grass_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        132,
+        392,
+        132,
+        196
+      ],
+      "sha256": "0df0052ab544294a55fde41815bb0417586d4564a1c1f8c6e2d8de9cc256ce72"
+    },
+    {
+      "name": "floor_earth_clean",
+      "file": "tiles/floor_earth_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        264,
+        392,
+        132,
+        196
+      ],
+      "sha256": "3d7640253c8d84c3691da9725a659a64bdee197319a26e762fa999e67cd650b4"
+    },
+    {
+      "name": "floor_earth_aged",
+      "file": "tiles/floor_earth_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        396,
+        392,
+        132,
+        196
+      ],
+      "sha256": "d49238b26e1fc2f4812397403b3e6a25c16e5dd72e5bc2ee105aac1b10c038da"
+    },
+    {
+      "name": "floor_earth_cracked",
+      "file": "tiles/floor_earth_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        528,
+        392,
+        132,
+        196
+      ],
+      "sha256": "021c6188498b07d5a74db88dcc2b753508195df883d28222c48c95a3dae87820"
+    },
+    {
+      "name": "floor_earth_stained",
+      "file": "tiles/floor_earth_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        660,
+        392,
+        132,
+        196
+      ],
+      "sha256": "148c0ecebd5a2286a2ac6878549ee9223b021d4c374eeec487b0260c0e038bfc"
+    },
+    {
+      "name": "floor_paving_clean",
+      "file": "tiles/floor_paving_clean.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        792,
+        392,
+        132,
+        196
+      ],
+      "sha256": "7446a90ccc9e843ed86c5c6811519f3f2bee26fc0bed6aafefef2edd3ed4b84c"
+    },
+    {
+      "name": "floor_paving_aged",
+      "file": "tiles/floor_paving_aged.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        0,
+        588,
+        132,
+        196
+      ],
+      "sha256": "8aa48e344e469b78cb37ebb2e2a0497208bbc76d3a3ea5165064bb29486b0c50"
+    },
+    {
+      "name": "floor_paving_cracked",
+      "file": "tiles/floor_paving_cracked.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        132,
+        588,
+        132,
+        196
+      ],
+      "sha256": "98a11223780a85debd8f74c5acf4c51f767553337a3c73c79cbb27f880dd5858"
+    },
+    {
+      "name": "floor_paving_stained",
+      "file": "tiles/floor_paving_stained.png",
+      "category": "floor",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "1x1 floor diamond; variations share the same geometry.",
+      "atlas_rect": [
+        264,
+        588,
+        132,
+        196
+      ],
+      "sha256": "1f67470615a26e781287ce0d98fe55d974813f74b4ab68962c383bcd67a30a27"
+    },
+    {
+      "name": "wall_primary_u",
+      "file": "tiles/wall_primary_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        396,
+        588,
+        132,
+        196
+      ],
+      "sha256": "17e71d897fdf311f56cc98b06ca8ed1313a191c0803c65ae8cfcfd5b39244784"
+    },
+    {
+      "name": "wall_primary_v",
+      "file": "tiles/wall_primary_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        528,
+        588,
+        132,
+        196
+      ],
+      "sha256": "f3a352e45a1ff7192a4037436e285deddbc14d4acb271b4d71825ac8f425338b"
+    },
+    {
+      "name": "wall_accent_u",
+      "file": "tiles/wall_accent_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        660,
+        588,
+        132,
+        196
+      ],
+      "sha256": "8cb171b458263c930bdd269bb3f0ff882fa65065721f558251669cdfc4e8e065"
+    },
+    {
+      "name": "wall_accent_v",
+      "file": "tiles/wall_accent_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        792,
+        588,
+        132,
+        196
+      ],
+      "sha256": "f579964f11b441f213c2c070ad4b318b9af92a3b7a23dc42b8d73adc31b378bf"
+    },
+    {
+      "name": "wall_panel_u",
+      "file": "tiles/wall_panel_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        0,
+        784,
+        132,
+        196
+      ],
+      "sha256": "94b43de34c7c661fb992580d7355740ef6092ae6bbb479f67e0dd6e60012ecec"
+    },
+    {
+      "name": "wall_panel_v",
+      "file": "tiles/wall_panel_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "128px wall height; lower 40px wainscoting.",
+      "atlas_rect": [
+        132,
+        784,
+        132,
+        196
+      ],
+      "sha256": "4365a2114a187914dd79a689cd51074c660c0205bf73fbdadc0323be14aebb2a"
+    },
+    {
+      "name": "wall_doorway_u",
+      "file": "tiles/wall_doorway_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "doorway wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        264,
+        784,
+        132,
+        196
+      ],
+      "sha256": "858f97351cadac3a69f28eddd1c61b928f9f3a5484a133c1055651130821fd0f"
+    },
+    {
+      "name": "wall_doorway_v",
+      "file": "tiles/wall_doorway_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "doorway wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        396,
+        784,
+        132,
+        196
+      ],
+      "sha256": "c9c8187d2bf2ac84cdb835df01b98ff7d14b450a7d7a4a4978dd8c22763a5101"
+    },
+    {
+      "name": "wall_window_u",
+      "file": "tiles/wall_window_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "window wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        528,
+        784,
+        132,
+        196
+      ],
+      "sha256": "6183c88bed47f9e1e8689b2af34ae028fc74f44325b000f3951abe42fb7decc0"
+    },
+    {
+      "name": "wall_window_v",
+      "file": "tiles/wall_window_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "window wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        660,
+        784,
+        132,
+        196
+      ],
+      "sha256": "0ad8db9ebe15f0290de8f8197534a16636ef791e7359ee54d1a4ba8f9f73d84d"
+    },
+    {
+      "name": "wall_half_height_u",
+      "file": "tiles/wall_half_height_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "half_height wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        792,
+        784,
+        132,
+        196
+      ],
+      "sha256": "8f3bfb076d95bfd6e029650ee875c86fb22b7d38933f5920bac365540b16e15a"
+    },
+    {
+      "name": "wall_half_height_v",
+      "file": "tiles/wall_half_height_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "half_height wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        0,
+        980,
+        132,
+        196
+      ],
+      "sha256": "c3ae83351792f12d198bf2f3d2b62a3608813cd285c0edb14c17cc0434b33d17"
+    },
+    {
+      "name": "wall_archway_u",
+      "file": "tiles/wall_archway_u.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "archway wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        132,
+        980,
+        132,
+        196
+      ],
+      "sha256": "0766e24b0af4d6a7febbeffe04c5f0e5180fdff80c6dec06b248a7d29fe73574"
+    },
+    {
+      "name": "wall_archway_v",
+      "file": "tiles/wall_archway_v.png",
+      "category": "wall",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "archway wall; same anchors and endpoints as plain walls.",
+      "atlas_rect": [
+        264,
+        980,
+        132,
+        196
+      ],
+      "sha256": "07c0e2d4e377860b833f3a750486c7deb9196a4bc0f8b8658d0ef1b70cbab364"
+    },
+    {
+      "name": "door_closed_u",
+      "file": "tiles/door_closed_u.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "Fits the doorway opening at the same world origin.",
+      "atlas_rect": [
+        396,
+        980,
+        132,
+        196
+      ],
+      "sha256": "25fc4287bd0863ff8484fbf8157b0687d80052a44d35ead51f57f0aa00b3eed7"
+    },
+    {
+      "name": "window_fixture_u",
+      "file": "tiles/window_fixture_u.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "Decorative window; overlay on a plain wall at the same origin.",
+      "atlas_rect": [
+        528,
+        980,
+        132,
+        196
+      ],
+      "sha256": "a2ddd5d1bebd0dafaf5806ce335adcc281fc6b2932baaaed2e4e1afcb2a431b2"
+    },
+    {
+      "name": "foundation_edge_u",
+      "file": "tiles/foundation_edge_u.png",
+      "category": "edge",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "Attach along exposed floor edge; extends 14px below floor.",
+      "atlas_rect": [
+        660,
+        980,
+        132,
+        196
+      ],
+      "sha256": "f9f81d78dbb11bcfcdd8953f245ab16eae087501a3189b7e432f2a94c558cd81"
+    },
+    {
+      "name": "door_threshold_u",
+      "file": "tiles/door_threshold_u.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "Small threshold aligned to a doorway.",
+      "atlas_rect": [
+        792,
+        980,
+        132,
+        196
+      ],
+      "sha256": "966d6cec02dbcdbdc44cd9f9950b0855f16b3059e7803483bec6bf4c78ce8237"
+    },
+    {
+      "name": "door_closed_v",
+      "file": "tiles/door_closed_v.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "Fits the doorway opening at the same world origin.",
+      "atlas_rect": [
+        0,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "422ad66b0432a3e034c2fddeee75949d96fd103a3d8453a3095019a7b8b69f47"
+    },
+    {
+      "name": "window_fixture_v",
+      "file": "tiles/window_fixture_v.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "Decorative window; overlay on a plain wall at the same origin.",
+      "atlas_rect": [
+        132,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "9f0f68d5835b70964d0a2b596185fdc722dd4c86dac64f7679571b9528a9afee"
+    },
+    {
+      "name": "foundation_edge_v",
+      "file": "tiles/foundation_edge_v.png",
+      "category": "edge",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "Attach along exposed floor edge; extends 14px below floor.",
+      "atlas_rect": [
+        264,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "dcddc9b5a712d858c28d4069cbab81d1221e02758b6a9b7d9991c4dee84caebc"
+    },
+    {
+      "name": "door_threshold_v",
+      "file": "tiles/door_threshold_v.png",
+      "category": "fixture",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "Small threshold aligned to a doorway.",
+      "atlas_rect": [
+        396,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "84d13202bc6a840e14533329cbe915ba377b94233fe3e72c9ae6fbf5a5278809"
+    },
+    {
+      "name": "corner_pilaster",
+      "file": "tiles/corner_pilaster.png",
+      "category": "column",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": null,
+      "notes": "Place at a shared back-wall origin to conceal the corner join.",
+      "atlas_rect": [
+        528,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "65d52934d600dbc7b62aeb42154c61b825324a47f33043ffccbc0482b602c210"
+    },
+    {
+      "name": "garden_fence_u",
+      "file": "tiles/garden_fence_u.png",
+      "category": "fence",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "One grid-edge-wide garden piece, height 46px.",
+      "atlas_rect": [
+        660,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "53a3f4c9cf6611d2f5653f0fb4bae8544d68c02fd7b676e89620b0ddedbc075c"
+    },
+    {
+      "name": "garden_gate_u",
+      "file": "tiles/garden_gate_u.png",
+      "category": "fence",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "u",
+      "notes": "One grid-edge-wide garden piece, height 46px.",
+      "atlas_rect": [
+        792,
+        1176,
+        132,
+        196
+      ],
+      "sha256": "eb50bfe08d95c3922961a2e330bf88a044a3d29dd3ce7be31d459b36f46d7eef"
+    },
+    {
+      "name": "garden_fence_v",
+      "file": "tiles/garden_fence_v.png",
+      "category": "fence",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "One grid-edge-wide garden piece, height 46px.",
+      "atlas_rect": [
+        0,
+        1372,
+        132,
+        196
+      ],
+      "sha256": "0a87f2e78dc8521276b351d05913197df8cead2f58fd2fda9898c584164d332f"
+    },
+    {
+      "name": "garden_gate_v",
+      "file": "tiles/garden_gate_v.png",
+      "category": "fence",
+      "size": [
+        132,
+        196
+      ],
+      "world_origin_pixels": [
+        66,
+        130
+      ],
+      "grid_footprint": [
+        1,
+        1
+      ],
+      "orientation": "v",
+      "notes": "One grid-edge-wide garden piece, height 46px.",
+      "atlas_rect": [
+        132,
+        1372,
+        132,
+        196
+      ],
+      "sha256": "59135473bf32de932221a84cb685558c25170ef866b6de6f4968053378b00cc2"
+    }
+  ]
+}

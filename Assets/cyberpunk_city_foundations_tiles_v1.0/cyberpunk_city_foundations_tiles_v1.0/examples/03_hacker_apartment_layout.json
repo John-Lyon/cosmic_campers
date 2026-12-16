@@ -1,0 +1,466 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_tile_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_tile_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [
+    {
+      "tile": "wall_accent_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "wall_window_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "wall_doorway_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "wall_accent_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "wall_accent_v",
+      "u": 0,
+      "v": 5
+    }
+  ],
+  "fixtures": [
+    {
+      "tile": "door_closed_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "corner_pilaster",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_low_futon_bed.png",
+      "u": 0.95,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.515021,
+      "screen_anchor": [
+        480,
+        264
+      ]
+    },
+    {
+      "file": "sprites/03_computer_desk.png",
+      "u": 1.8,
+      "v": 2.5,
+      "display_width": 125,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.586854,
+      "screen_anchor": [
+        425,
+        346
+      ]
+    },
+    {
+      "file": "sprites/02_compact_sofa.png",
+      "u": 3.8,
+      "v": 0.85,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.462963,
+      "screen_anchor": [
+        659,
+        357
+      ]
+    },
+    {
+      "file": "sprites/05_server_cabinet.png",
+      "u": 0.85,
+      "v": 3.8,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.80292,
+      "screen_anchor": [
+        281,
+        357
+      ]
+    },
+    {
+      "file": "sprites/04_rolling_desk_chair.png",
+      "u": 4.0,
+      "v": 2.5,
+      "display_width": 62,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.473282,
+      "screen_anchor": [
+        566,
+        416
+      ]
+    },
+    {
+      "file": "sprites/09_small_desktop_computer_tower.png",
+      "u": 2.8,
+      "v": 3.8,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.348993,
+      "screen_anchor": [
+        406,
+        419
+      ]
+    },
+    {
+      "file": "sprites/11_portable_battery.png",
+      "u": 1.9,
+      "v": 4.7,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.607735,
+      "screen_anchor": [
+        291,
+        419
+      ]
+    },
+    {
+      "file": "sprites/14_potted_succulent.png",
+      "u": 4.8,
+      "v": 1.9,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.396947,
+      "screen_anchor": [
+        656,
+        422
+      ]
+    },
+    {
+      "file": "sprites/21_stacked_data_cartridges.png",
+      "u": 3.5,
+      "v": 4.8,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.647059,
+      "screen_anchor": [
+        387,
+        474
+      ]
+    },
+    {
+      "file": "sprites/06_widescreen_monitor_on_stand.png",
+      "u": 4.8,
+      "v": 4.1,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.268041,
+      "screen_anchor": [
+        515,
+        493
+      ]
+    }
+  ],
+  "prop_pack": "cyberpunk_city_hacker_apartment_sprites_v1.0",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dr7yu5du1ce4s"]
+
+[ext_resource type="Texture2D" uid="uid://bffoyo8uogit8" path="res://Assets/orbital/art/props-with-shadows.png" id="1_3lb5q"]
+[ext_resource type="Script" uid="uid://bq7u2dvqi5ptq" path="res://Scripts/generator.gd" id="1_8su6d"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8su6d"]
+radius = 25.0
+
+[node name="Generator" type="Area2D" unique_id=647583717 groups=["generator"]]
+script = ExtResource("1_8su6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1683960246]
+texture = ExtResource("1_3lb5q")
+region_enabled = true
+region_rect = Rect2(96, 35, 35, 35)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=705944314]
+position = Vector2(-2, 8)
+shape = SubResource("CircleShape2D_8su6d")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

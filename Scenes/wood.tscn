@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bcthbdwki7lho"]
 
-[ext_resource type="Script" uid="uid://wbgvv3j238mr" path="res://Scenes/wood.gd" id="1_tfydv"]
+[ext_resource type="Script" uid="uid://wbgvv3j238mr" path="res://Scripts/wood.gd" id="1_tfydv"]
 [ext_resource type="Texture2D" uid="uid://bos3snk3b4rrb" path="res://Assets/TileMap2.2.0/TileMap2.2.0.png" id="1_wy180"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_m0qpv"]

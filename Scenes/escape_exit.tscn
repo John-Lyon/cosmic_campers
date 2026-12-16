@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d20v4kj1r0qqm"]
+
+[ext_resource type="Script" uid="uid://bjxtl5wq4k5rf" path="res://Scripts/escape_exit.gd" id="1_1vik3"]
+[ext_resource type="Texture2D" uid="uid://bffoyo8uogit8" path="res://Assets/orbital/art/props-with-shadows.png" id="1_yg7vm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_86usj"]
+radius = 35.0
+
+[node name="EscapeExit" type="Area2D" unique_id=425103780]
+script = ExtResource("1_1vik3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117128863]
+position = Vector2(-0.5, 0)
+scale = Vector2(0.99609375, 1)
+texture = ExtResource("1_yg7vm")
+region_enabled = true
+region_rect = Rect2(64, 64, 32, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1766141178]
+shape = SubResource("CircleShape2D_86usj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

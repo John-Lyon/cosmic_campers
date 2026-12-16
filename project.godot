@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Cosmic Campers"
-run/main_scene="uid://cbqilpankdd7q"
+run/main_scene="uid://c4ophksly3qu4"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*uid://eegixsg1ojaw"
 
 [display]
 

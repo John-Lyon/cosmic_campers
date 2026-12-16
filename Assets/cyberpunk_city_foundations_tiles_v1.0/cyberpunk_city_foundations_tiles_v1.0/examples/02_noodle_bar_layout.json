@@ -1,0 +1,466 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_stone_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_stone_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [
+    {
+      "tile": "wall_primary_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "wall_primary_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "wall_window_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "wall_primary_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "wall_doorway_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "wall_primary_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "wall_primary_v",
+      "u": 0,
+      "v": 5
+    }
+  ],
+  "fixtures": [
+    {
+      "tile": "door_closed_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "corner_pilaster",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_noodle_bar_counter.png",
+      "u": 0.95,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.526316,
+      "screen_anchor": [
+        480,
+        264
+      ]
+    },
+    {
+      "file": "sprites/14_hanging_pan_rack.png",
+      "u": 3.6,
+      "v": 0.05,
+      "display_width": 45,
+      "layer": 1,
+      "lift": 72,
+      "scale": 0.218447,
+      "screen_anchor": [
+        697,
+        253
+      ]
+    },
+    {
+      "file": "sprites/03_bar_stool.png",
+      "u": 1.8,
+      "v": 2.5,
+      "display_width": 62,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.632653,
+      "screen_anchor": [
+        425,
+        346
+      ]
+    },
+    {
+      "file": "sprites/02_metal_dining_table.png",
+      "u": 3.8,
+      "v": 0.85,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.502283,
+      "screen_anchor": [
+        659,
+        357
+      ]
+    },
+    {
+      "file": "sprites/05_induction_cooktop.png",
+      "u": 0.85,
+      "v": 3.8,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.237443,
+      "screen_anchor": [
+        281,
+        357
+      ]
+    },
+    {
+      "file": "sprites/04_kitchen_refrigerator.png",
+      "u": 4.0,
+      "v": 2.5,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.671141,
+      "screen_anchor": [
+        566,
+        416
+      ]
+    },
+    {
+      "file": "sprites/11_drink_dispenser.png",
+      "u": 1.9,
+      "v": 4.7,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.393939,
+      "screen_anchor": [
+        291,
+        419
+      ]
+    },
+    {
+      "file": "sprites/21_waste_bin.png",
+      "u": 3.5,
+      "v": 4.8,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.351351,
+      "screen_anchor": [
+        387,
+        474
+      ]
+    },
+    {
+      "file": "sprites/06_stock_pot.png",
+      "u": 4.8,
+      "v": 4.1,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.295455,
+      "screen_anchor": [
+        515,
+        493
+      ]
+    },
+    {
+      "file": "sprites/09_condiment_bottle_cluster.png",
+      "u": 3.5799999999999996,
+      "v": 0.9299999999999999,
+      "display_width": 28,
+      "layer": 2,
+      "lift": 57,
+      "scale": 0.136585,
+      "screen_anchor": [
+        640,
+        295
+      ]
+    }
+  ],
+  "prop_pack": "cyberpunk_city_noodle_bar_sprites_v1.0",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}

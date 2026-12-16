@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cras1fmg0p4er"]
+
+[ext_resource type="Script" uid="uid://bndwahr4m181x" path="res://Scripts/energy.gd" id="1_gr1ml"]
+[ext_resource type="Texture2D" uid="uid://dq5m68isps77" path="res://Assets/orbital/art/props/power_cell.png" id="2_gr1ml"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_41mww"]
+radius = 7.0
+height = 28.0
+
+[node name="energy" type="Area2D" unique_id=640075114]
+script = ExtResource("1_gr1ml")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1466818362]
+texture = ExtResource("2_gr1ml")
+region_rect = Rect2(256, 144, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128535146]
+shape = SubResource("CapsuleShape2D_41mww")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

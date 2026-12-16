@@ -6,7 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://c2nf44iew6py6" path="res://Assets/Fantasy Lands Basic Package/Sprites/Icons/Brown Mushroom_icon.png" id="3_x5vpj"]
 [ext_resource type="PackedScene" uid="uid://bcthbdwki7lho" path="res://Scenes/wood.tscn" id="4_a45rl"]
 [ext_resource type="PackedScene" uid="uid://bat6mextun58w" path="res://Scenes/Food.tscn" id="6_jb45x"]
-[ext_resource type="Script" uid="uid://cd7g5gid8xrxd" path="res://Scenes/campfire_area.gd" id="7_508db"]
+[ext_resource type="Script" uid="uid://cd7g5gid8xrxd" path="res://Scripts/campfire_area.gd" id="7_508db"]
+[ext_resource type="Script" uid="uid://bgufj1h17ikyg" path="res://Scripts/abduction_manager.gd" id="8_ts2rp"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a45rl"]
 texture = ExtResource("1_4e3pi")
@@ -493,6 +494,44 @@ script = ExtResource("7_508db")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CampfireArea" unique_id=1476751512]
 position = Vector2(-209, -173)
 shape = SubResource("CapsuleShape2D_m0qpv")
+
+[node name="AbductionManager" type="Node" parent="." unique_id=2048360588 groups=["abduction_manager"]]
+script = ExtResource("8_ts2rp")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1906018109]
+
+[node name="GameUI" type="Control" parent="HUD" unique_id=244683391]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WoodLabel" type="Label" parent="HUD/GameUI" unique_id=467354252 groups=["wood_label"]]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 29.0
+offset_right = 86.0
+offset_bottom = 52.0
+text = "Wood: 0/5"
+
+[node name="FoodLabel" type="Label" parent="HUD/GameUI" unique_id=1668559205 groups=["food_label"]]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 54.0
+offset_right = 81.0
+offset_bottom = 103.0
+text = "Food: 0/5
+"
+
+[node name="ObjectiveLabel" type="Label" parent="HUD/GameUI" unique_id=2071105730 groups=["objective_label"]]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 335.0
+offset_bottom = 26.0
+text = "Gather Supplies and prepare the Campfire"
 
 [connection signal="body_entered" from="CampfireArea" to="CampfireArea" method="_on_body_entered"]
 [connection signal="body_exited" from="CampfireArea" to="CampfireArea" method="_on_body_exited"]

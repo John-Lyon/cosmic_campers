@@ -1,0 +1,737 @@
+{
+  "pack": "Industrial Rooftops",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    1004,
+    1680
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "ventilation_fan_housing",
+      "file": "sprites/01_ventilation_fan_housing.png",
+      "width": 223,
+      "height": 194,
+      "pivot_pixels": [
+        111,
+        186
+      ],
+      "source_cell": [
+        0,
+        0,
+        280,
+        280
+      ],
+      "source_trim": [
+        43,
+        90,
+        250,
+        268
+      ],
+      "sha256": "a63bd056d7f7c3beb8b66d0cd3d5a50c35bf7b0f5104538e27320f72f02e309a",
+      "atlas_rect": [
+        14,
+        43,
+        223,
+        194
+      ]
+    },
+    {
+      "id": 2,
+      "name": "air_conditioner_unit",
+      "file": "sprites/02_air_conditioner_unit.png",
+      "width": 202,
+      "height": 187,
+      "pivot_pixels": [
+        101,
+        179
+      ],
+      "source_cell": [
+        280,
+        0,
+        529,
+        305
+      ],
+      "source_trim": [
+        29,
+        100,
+        215,
+        271
+      ],
+      "sha256": "388d27a58fd367335960eb8bf87e7f640131433a84c0ce3e619c4a82f4835e33",
+      "atlas_rect": [
+        275,
+        46,
+        202,
+        187
+      ]
+    },
+    {
+      "id": 3,
+      "name": "water_tank_on_frame",
+      "file": "sprites/03_water_tank_on_frame.png",
+      "width": 189,
+      "height": 257,
+      "pivot_pixels": [
+        94,
+        249
+      ],
+      "source_cell": [
+        529,
+        0,
+        781,
+        311
+      ],
+      "source_trim": [
+        34,
+        44,
+        207,
+        285
+      ],
+      "sha256": "4242adcebd4d9f8a661609ecc87f8343f9c413c24f5bbd3b9e98c7efadbbb0f1",
+      "atlas_rect": [
+        533,
+        11,
+        189,
+        257
+      ]
+    },
+    {
+      "id": 4,
+      "name": "satellite_dish",
+      "file": "sprites/04_satellite_dish.png",
+      "width": 192,
+      "height": 220,
+      "pivot_pixels": [
+        96,
+        212
+      ],
+      "source_cell": [
+        781,
+        0,
+        1024,
+        318
+      ],
+      "source_trim": [
+        45,
+        70,
+        221,
+        274
+      ],
+      "sha256": "1eaaf58efd0d3104518fab15e0e365429ca270722c324f91f0431a5345620c7e",
+      "atlas_rect": [
+        782,
+        30,
+        192,
+        220
+      ]
+    },
+    {
+      "id": 5,
+      "name": "antenna_mast",
+      "file": "sprites/05_antenna_mast.png",
+      "width": 110,
+      "height": 280,
+      "pivot_pixels": [
+        55,
+        272
+      ],
+      "source_cell": [
+        0,
+        280,
+        234,
+        571
+      ],
+      "source_trim": [
+        96,
+        12,
+        190,
+        276
+      ],
+      "sha256": "99452c6c659c17e29c46dc2944b8c56b8133fb19fc05533988ad8babc9479e71",
+      "atlas_rect": [
+        70,
+        280,
+        110,
+        280
+      ]
+    },
+    {
+      "id": 6,
+      "name": "solar_panel_on_frame",
+      "file": "sprites/06_solar_panel_on_frame.png",
+      "width": 231,
+      "height": 220,
+      "pivot_pixels": [
+        115,
+        212
+      ],
+      "source_cell": [
+        234,
+        305,
+        517,
+        559
+      ],
+      "source_trim": [
+        46,
+        33,
+        261,
+        237
+      ],
+      "sha256": "8d5f3832f76e8cc23bf77af0043ab147f36683b8b5f281678584dc7e7b42e0e6",
+      "atlas_rect": [
+        261,
+        310,
+        231,
+        220
+      ]
+    },
+    {
+      "id": 7,
+      "name": "power_generator",
+      "file": "sprites/07_power_generator.png",
+      "width": 235,
+      "height": 223,
+      "pivot_pixels": [
+        117,
+        215
+      ],
+      "source_cell": [
+        517,
+        311,
+        778,
+        570
+      ],
+      "source_trim": [
+        23,
+        27,
+        242,
+        234
+      ],
+      "sha256": "4b513cc0e5f85e706642635482200a7bfba3a45e90e53bd39b36762468ade5ef",
+      "atlas_rect": [
+        510,
+        308,
+        235,
+        223
+      ]
+    },
+    {
+      "id": 8,
+      "name": "battery_bank",
+      "file": "sprites/08_battery_bank.png",
+      "width": 217,
+      "height": 194,
+      "pivot_pixels": [
+        108,
+        186
+      ],
+      "source_cell": [
+        778,
+        318,
+        1024,
+        576
+      ],
+      "source_trim": [
+        19,
+        45,
+        220,
+        223
+      ],
+      "sha256": "fbedf714a49a64828ba13deb9e8cf24584a8eb7b89f901eccebeb256f1a6dd52",
+      "atlas_rect": [
+        770,
+        323,
+        217,
+        194
+      ]
+    },
+    {
+      "id": 9,
+      "name": "metal_maintenance_workbench",
+      "file": "sprites/09_metal_maintenance_workbench.png",
+      "width": 225,
+      "height": 202,
+      "pivot_pixels": [
+        112,
+        194
+      ],
+      "source_cell": [
+        0,
+        571,
+        280,
+        791
+      ],
+      "source_trim": [
+        42,
+        15,
+        251,
+        201
+      ],
+      "sha256": "fb82aa285180f2523f76c16d92505501e7cb77f41d7f039d1af5c12d820aedee",
+      "atlas_rect": [
+        13,
+        599,
+        225,
+        202
+      ]
+    },
+    {
+      "id": 10,
+      "name": "tool_cabinet",
+      "file": "sprites/10_tool_cabinet.png",
+      "width": 188,
+      "height": 206,
+      "pivot_pixels": [
+        94,
+        198
+      ],
+      "source_cell": [
+        280,
+        559,
+        516,
+        778
+      ],
+      "source_trim": [
+        28,
+        19,
+        200,
+        209
+      ],
+      "sha256": "b85930e9d99d88affd51633aba5d7b21e392d3bc995b3707b0feec707f7f4edf",
+      "atlas_rect": [
+        282,
+        597,
+        188,
+        206
+      ]
+    },
+    {
+      "id": 11,
+      "name": "cable_spool",
+      "file": "sprites/11_cable_spool.png",
+      "width": 177,
+      "height": 201,
+      "pivot_pixels": [
+        88,
+        193
+      ],
+      "source_cell": [
+        516,
+        570,
+        750,
+        808
+      ],
+      "source_trim": [
+        35,
+        25,
+        196,
+        210
+      ],
+      "sha256": "5bf2d1794b6db144c8fbc6f86b0384d89fc70ee05c2a9b0c6526456ce275becf",
+      "atlas_rect": [
+        539,
+        599,
+        177,
+        201
+      ]
+    },
+    {
+      "id": 12,
+      "name": "pipe_bundle",
+      "file": "sprites/12_pipe_bundle.png",
+      "width": 220,
+      "height": 164,
+      "pivot_pixels": [
+        110,
+        156
+      ],
+      "source_cell": [
+        750,
+        576,
+        1024,
+        791
+      ],
+      "source_trim": [
+        38,
+        35,
+        242,
+        183
+      ],
+      "sha256": "62a84b6d91dab65b362e136ee155401db3067d1e28d568c1835909d2b26a31d9",
+      "atlas_rect": [
+        768,
+        618,
+        220,
+        164
+      ]
+    },
+    {
+      "id": 13,
+      "name": "rooftop_access_hatch",
+      "file": "sprites/13_rooftop_access_hatch.png",
+      "width": 251,
+      "height": 226,
+      "pivot_pixels": [
+        125,
+        218
+      ],
+      "source_cell": [
+        0,
+        791,
+        312,
+        1047
+      ],
+      "source_trim": [
+        32,
+        18,
+        267,
+        228
+      ],
+      "sha256": "c90dca6e5869aff90d87357682a2f77d969fb348d3dadfe2cb8ee37aebdf03b8",
+      "atlas_rect": [
+        0,
+        867,
+        251,
+        226
+      ]
+    },
+    {
+      "id": 14,
+      "name": "maintenance_ladder",
+      "file": "sprites/14_maintenance_ladder.png",
+      "width": 125,
+      "height": 252,
+      "pivot_pixels": [
+        62,
+        244
+      ],
+      "source_cell": [
+        312,
+        778,
+        518,
+        1040
+      ],
+      "source_trim": [
+        46,
+        10,
+        155,
+        246
+      ],
+      "sha256": "b576d1e9dfbd413f8b6dd433517b522a8af90c4ea5ff95782951cef03566f6f9",
+      "atlas_rect": [
+        314,
+        854,
+        125,
+        252
+      ]
+    },
+    {
+      "id": 15,
+      "name": "warning_beacon",
+      "file": "sprites/15_warning_beacon.png",
+      "width": 147,
+      "height": 188,
+      "pivot_pixels": [
+        73,
+        180
+      ],
+      "source_cell": [
+        518,
+        808,
+        746,
+        1048
+      ],
+      "source_trim": [
+        50,
+        28,
+        181,
+        200
+      ],
+      "sha256": "320451e8e162c9bd17e677a0622203b0a75c3e2c98c207c5e964ba92c21bffbe",
+      "atlas_rect": [
+        554,
+        886,
+        147,
+        188
+      ]
+    },
+    {
+      "id": 16,
+      "name": "metal_storage_crate",
+      "file": "sprites/16_metal_storage_crate.png",
+      "width": 218,
+      "height": 203,
+      "pivot_pixels": [
+        109,
+        195
+      ],
+      "source_cell": [
+        746,
+        791,
+        1024,
+        1035
+      ],
+      "source_trim": [
+        46,
+        30,
+        248,
+        217
+      ],
+      "sha256": "0808e2603534f07f47b590557f6079605a2284b687bb0aae55906302d1628719",
+      "atlas_rect": [
+        769,
+        878,
+        218,
+        203
+      ]
+    },
+    {
+      "id": 17,
+      "name": "service_drone",
+      "file": "sprites/17_service_drone.png",
+      "width": 240,
+      "height": 176,
+      "pivot_pixels": [
+        120,
+        168
+      ],
+      "source_cell": [
+        0,
+        1047,
+        298,
+        1258
+      ],
+      "source_trim": [
+        34,
+        27,
+        258,
+        187
+      ],
+      "sha256": "cf94dc20c6b79db3aad84ac5fa267cd8b7ab77fe7d3d5fc58c87e59dc3b81cf7",
+      "atlas_rect": [
+        5,
+        1172,
+        240,
+        176
+      ]
+    },
+    {
+      "id": 18,
+      "name": "fuel_drum",
+      "file": "sprites/18_fuel_drum.png",
+      "width": 128,
+      "height": 203,
+      "pivot_pixels": [
+        64,
+        195
+      ],
+      "source_cell": [
+        298,
+        1040,
+        491,
+        1262
+      ],
+      "source_trim": [
+        39,
+        17,
+        151,
+        204
+      ],
+      "sha256": "9e39699e09902e0851f610824865d33722420b15a396c794d46660724bf65281",
+      "atlas_rect": [
+        312,
+        1158,
+        128,
+        203
+      ]
+    },
+    {
+      "id": 19,
+      "name": "rolled_tarpaulin",
+      "file": "sprites/19_rolled_tarpaulin.png",
+      "width": 250,
+      "height": 168,
+      "pivot_pixels": [
+        125,
+        160
+      ],
+      "source_cell": [
+        491,
+        1048,
+        790,
+        1260
+      ],
+      "source_trim": [
+        42,
+        40,
+        276,
+        192
+      ],
+      "sha256": "a04f19c860f89380339af28871c89831d8579fb9a0a73b7622f9414eb81e037b",
+      "atlas_rect": [
+        502,
+        1176,
+        250,
+        168
+      ]
+    },
+    {
+      "id": 20,
+      "name": "hose_reel",
+      "file": "sprites/20_hose_reel.png",
+      "width": 196,
+      "height": 197,
+      "pivot_pixels": [
+        98,
+        189
+      ],
+      "source_cell": [
+        790,
+        1035,
+        1024,
+        1273
+      ],
+      "source_trim": [
+        24,
+        28,
+        204,
+        209
+      ],
+      "sha256": "2cdd41564c875d0ac66d7af4cc273f15ebc7aadb15c48900c9e63b923d32638c",
+      "atlas_rect": [
+        780,
+        1161,
+        196,
+        197
+      ]
+    },
+    {
+      "id": 21,
+      "name": "utility_junction_box",
+      "file": "sprites/21_utility_junction_box.png",
+      "width": 135,
+      "height": 218,
+      "pivot_pixels": [
+        67,
+        210
+      ],
+      "source_cell": [
+        0,
+        1258,
+        248,
+        1536
+      ],
+      "source_trim": [
+        73,
+        24,
+        192,
+        226
+      ],
+      "sha256": "95e3b14f689056a8a8aa743b91bb31650a6c093154dfce6a56547e5f6fa8a3f5",
+      "atlas_rect": [
+        58,
+        1431,
+        135,
+        218
+      ]
+    },
+    {
+      "id": 22,
+      "name": "metal_folding_chair",
+      "file": "sprites/22_metal_folding_chair.png",
+      "width": 163,
+      "height": 235,
+      "pivot_pixels": [
+        81,
+        227
+      ],
+      "source_cell": [
+        248,
+        1262,
+        506,
+        1536
+      ],
+      "source_trim": [
+        56,
+        19,
+        203,
+        238
+      ],
+      "sha256": "ad1a0a93cdeabfa0fbc8e032585f5a3619d9394e56eadc5a9f2c1fe7d82f4189",
+      "atlas_rect": [
+        295,
+        1422,
+        163,
+        235
+      ]
+    },
+    {
+      "id": 23,
+      "name": "blank_maintenance_sign",
+      "file": "sprites/23_blank_maintenance_sign.png",
+      "width": 176,
+      "height": 226,
+      "pivot_pixels": [
+        88,
+        218
+      ],
+      "source_cell": [
+        506,
+        1260,
+        760,
+        1536
+      ],
+      "source_trim": [
+        55,
+        22,
+        215,
+        232
+      ],
+      "sha256": "931da2cb6977fe422ed77be2bc5e696a0533759fcfd84abaf099020073cf6a57",
+      "atlas_rect": [
+        539,
+        1427,
+        176,
+        226
+      ]
+    },
+    {
+      "id": 24,
+      "name": "small_rooftop_planter",
+      "file": "sprites/24_small_rooftop_planter.png",
+      "width": 202,
+      "height": 200,
+      "pivot_pixels": [
+        101,
+        192
+      ],
+      "source_cell": [
+        760,
+        1273,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        39,
+        31,
+        225,
+        215
+      ],
+      "sha256": "1fc6cbb2d56f029201e5d9edad02753328418e798cd60d7036da684e398683a7",
+      "atlas_rect": [
+        777,
+        1440,
+        202,
+        200
+      ]
+    }
+  ]
+}

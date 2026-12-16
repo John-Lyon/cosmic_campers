@@ -187,12 +187,15 @@ position = Vector2(-4, -90)
 shape = SubResource("CapsuleShape2D_m0qpv")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1907683210]
+process_mode = 3
 
 [node name="GameUI" type="Control" parent="HUD" unique_id=1517721265]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("3_p0lpg")
 
 [node name="PauseButton" type="Button" parent="HUD/GameUI" unique_id=1031804330]
@@ -314,3 +317,6 @@ offset_top = 600.0
 offset_right = 1240.0
 offset_bottom = 680.0
 text = "INTERACT"
+
+[connection signal="pressed" from="HUD/GameUI/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="HUD/GameUI/InventoryButton" to="." method="_on_inventory_button_pressed"]

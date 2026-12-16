@@ -1,0 +1,737 @@
+{
+  "pack": "Hacker Apartment",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    932,
+    1332
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "low_futon_bed",
+      "file": "sprites/01_low_futon_bed.png",
+      "width": 233,
+      "height": 167,
+      "pivot_pixels": [
+        116,
+        159
+      ],
+      "source_cell": [
+        0,
+        0,
+        274,
+        301
+      ],
+      "source_trim": [
+        41,
+        124,
+        258,
+        275
+      ],
+      "sha256": "98578163b4efdd35e4e4e389b97e114a24adf84c69a9c78fe10a1dd6d3e27eae",
+      "atlas_rect": [
+        0,
+        27,
+        233,
+        167
+      ]
+    },
+    {
+      "id": 2,
+      "name": "compact_sofa",
+      "file": "sprites/02_compact_sofa.png",
+      "width": 216,
+      "height": 180,
+      "pivot_pixels": [
+        108,
+        172
+      ],
+      "source_cell": [
+        274,
+        0,
+        512,
+        312
+      ],
+      "source_trim": [
+        16,
+        114,
+        216,
+        278
+      ],
+      "sha256": "a89af7de2431fdd8c961447f59fbe928f99146b64e74e07015ea6d62cd9352e7",
+      "atlas_rect": [
+        241,
+        21,
+        216,
+        180
+      ]
+    },
+    {
+      "id": 3,
+      "name": "computer_desk",
+      "file": "sprites/03_computer_desk.png",
+      "width": 213,
+      "height": 215,
+      "pivot_pixels": [
+        106,
+        207
+      ],
+      "source_cell": [
+        512,
+        0,
+        787,
+        331
+      ],
+      "source_trim": [
+        25,
+        82,
+        222,
+        281
+      ],
+      "sha256": "7289fd923309b3f93ef7350f43a28e205d618dc2c22d831ef4b81cb397ac53f5",
+      "atlas_rect": [
+        476,
+        3,
+        213,
+        215
+      ]
+    },
+    {
+      "id": 4,
+      "name": "rolling_desk_chair",
+      "file": "sprites/04_rolling_desk_chair.png",
+      "width": 131,
+      "height": 200,
+      "pivot_pixels": [
+        65,
+        192
+      ],
+      "source_cell": [
+        787,
+        0,
+        1024,
+        317
+      ],
+      "source_trim": [
+        51,
+        100,
+        166,
+        284
+      ],
+      "sha256": "b6c7d36ebfd34825836d332a0d180a288980a1d23a72d9e29de21e749bcb4354",
+      "atlas_rect": [
+        750,
+        11,
+        131,
+        200
+      ]
+    },
+    {
+      "id": 5,
+      "name": "server_cabinet",
+      "file": "sprites/05_server_cabinet.png",
+      "width": 137,
+      "height": 221,
+      "pivot_pixels": [
+        68,
+        213
+      ],
+      "source_cell": [
+        0,
+        301,
+        246,
+        559
+      ],
+      "source_trim": [
+        72,
+        27,
+        193,
+        232
+      ],
+      "sha256": "f2916675169591d160c0116e887ea03dad495c22740beae88ea623321853dd8c",
+      "atlas_rect": [
+        48,
+        222,
+        137,
+        221
+      ]
+    },
+    {
+      "id": 6,
+      "name": "widescreen_monitor_on_stand",
+      "file": "sprites/06_widescreen_monitor_on_stand.png",
+      "width": 194,
+      "height": 185,
+      "pivot_pixels": [
+        97,
+        177
+      ],
+      "source_cell": [
+        246,
+        312,
+        506,
+        567
+      ],
+      "source_trim": [
+        53,
+        34,
+        231,
+        203
+      ],
+      "sha256": "56345da730c82ba98c99a9475edae3dc025d9fd2caad4e2ad3634efca44453ed",
+      "atlas_rect": [
+        252,
+        240,
+        194,
+        185
+      ]
+    },
+    {
+      "id": 7,
+      "name": "keyboard",
+      "file": "sprites/07_keyboard.png",
+      "width": 214,
+      "height": 134,
+      "pivot_pixels": [
+        107,
+        126
+      ],
+      "source_cell": [
+        506,
+        331,
+        781,
+        553
+      ],
+      "source_trim": [
+        31,
+        51,
+        229,
+        169
+      ],
+      "sha256": "d4be16e164cbf06fdf87a2b888b20ae4d36e5b538b79463995b2aac615986e73",
+      "atlas_rect": [
+        475,
+        266,
+        214,
+        134
+      ]
+    },
+    {
+      "id": 8,
+      "name": "headset_on_stand",
+      "file": "sprites/08_headset_on_stand.png",
+      "width": 137,
+      "height": 188,
+      "pivot_pixels": [
+        68,
+        180
+      ],
+      "source_cell": [
+        781,
+        317,
+        1024,
+        549
+      ],
+      "source_trim": [
+        46,
+        33,
+        167,
+        205
+      ],
+      "sha256": "b9890d53d5ec2e7cdc02b07b8fc72c5a57d36c8159ff133d15b63ca3491913d1",
+      "atlas_rect": [
+        747,
+        239,
+        137,
+        188
+      ]
+    },
+    {
+      "id": 9,
+      "name": "small_desktop_computer_tower",
+      "file": "sprites/09_small_desktop_computer_tower.png",
+      "width": 149,
+      "height": 195,
+      "pivot_pixels": [
+        74,
+        187
+      ],
+      "source_cell": [
+        0,
+        559,
+        257,
+        805
+      ],
+      "source_trim": [
+        76,
+        27,
+        209,
+        206
+      ],
+      "sha256": "6bad7229dc4c083ed9417b64bdc6547369e69712b6c198ffc2d94fa2463cf6b6",
+      "atlas_rect": [
+        42,
+        457,
+        149,
+        195
+      ]
+    },
+    {
+      "id": 10,
+      "name": "cable_coil",
+      "file": "sprites/10_cable_coil.png",
+      "width": 189,
+      "height": 149,
+      "pivot_pixels": [
+        94,
+        141
+      ],
+      "source_cell": [
+        257,
+        567,
+        518,
+        787
+      ],
+      "source_trim": [
+        49,
+        52,
+        222,
+        185
+      ],
+      "sha256": "77632fd4aa32efaa3133456d704c819988a345ae3df43719510af660edc73779",
+      "atlas_rect": [
+        255,
+        480,
+        189,
+        149
+      ]
+    },
+    {
+      "id": 11,
+      "name": "portable_battery",
+      "file": "sprites/11_portable_battery.png",
+      "width": 181,
+      "height": 160,
+      "pivot_pixels": [
+        90,
+        152
+      ],
+      "source_cell": [
+        518,
+        553,
+        767,
+        790
+      ],
+      "source_trim": [
+        40,
+        55,
+        205,
+        199
+      ],
+      "sha256": "584d316f477715a069279c2b48e02b79956514cdca23f32aedcbc4bc1be5bafd",
+      "atlas_rect": [
+        492,
+        475,
+        181,
+        160
+      ]
+    },
+    {
+      "id": 12,
+      "name": "takeaway_noodle_carton",
+      "file": "sprites/12_takeaway_noodle_carton.png",
+      "width": 179,
+      "height": 195,
+      "pivot_pixels": [
+        89,
+        187
+      ],
+      "source_cell": [
+        767,
+        549,
+        1024,
+        793
+      ],
+      "source_trim": [
+        45,
+        28,
+        208,
+        207
+      ],
+      "sha256": "42206f375d4bd11b29f09b27ac7227cd0d6aaef3bf6fd114ef1aa63e82637033",
+      "atlas_rect": [
+        726,
+        457,
+        179,
+        195
+      ]
+    },
+    {
+      "id": 13,
+      "name": "coffee_mug",
+      "file": "sprites/13_coffee_mug.png",
+      "width": 141,
+      "height": 151,
+      "pivot_pixels": [
+        70,
+        143
+      ],
+      "source_cell": [
+        0,
+        805,
+        261,
+        1008
+      ],
+      "source_trim": [
+        72,
+        41,
+        197,
+        176
+      ],
+      "sha256": "1d398d7f9812db54f7988fc9f7f4ee6e499c46d6b194e24a863784cae249fa3b",
+      "atlas_rect": [
+        46,
+        701,
+        141,
+        151
+      ]
+    },
+    {
+      "id": 14,
+      "name": "potted_succulent",
+      "file": "sprites/14_potted_succulent.png",
+      "width": 131,
+      "height": 183,
+      "pivot_pixels": [
+        65,
+        175
+      ],
+      "source_cell": [
+        261,
+        787,
+        493,
+        1007
+      ],
+      "source_trim": [
+        63,
+        36,
+        178,
+        203
+      ],
+      "sha256": "de17640fcf807b0609c62a734f6baed1b70002c06d1e8703687c400d51db0698",
+      "atlas_rect": [
+        284,
+        685,
+        131,
+        183
+      ]
+    },
+    {
+      "id": 15,
+      "name": "metal_storage_trunk",
+      "file": "sprites/15_metal_storage_trunk.png",
+      "width": 195,
+      "height": 178,
+      "pivot_pixels": [
+        97,
+        170
+      ],
+      "source_cell": [
+        493,
+        790,
+        761,
+        1033
+      ],
+      "source_trim": [
+        53,
+        39,
+        232,
+        201
+      ],
+      "sha256": "534215ba93a053a03f66c005ca6acc2baac5d105c6523aa6f338cad1d1d71154",
+      "atlas_rect": [
+        485,
+        688,
+        195,
+        178
+      ]
+    },
+    {
+      "id": 16,
+      "name": "laundry_basket",
+      "file": "sprites/16_laundry_basket.png",
+      "width": 189,
+      "height": 178,
+      "pivot_pixels": [
+        94,
+        170
+      ],
+      "source_cell": [
+        761,
+        793,
+        1024,
+        1028
+      ],
+      "source_trim": [
+        39,
+        36,
+        212,
+        198
+      ],
+      "sha256": "513f8af6f50f479c390da07d01dc019d64f3257f33148162f4a1aedbbec5b4d8",
+      "atlas_rect": [
+        721,
+        688,
+        189,
+        178
+      ]
+    },
+    {
+      "id": 17,
+      "name": "floor_lamp",
+      "file": "sprites/17_floor_lamp.png",
+      "width": 80,
+      "height": 216,
+      "pivot_pixels": [
+        40,
+        208
+      ],
+      "source_cell": [
+        0,
+        1008,
+        244,
+        1265
+      ],
+      "source_trim": [
+        110,
+        27,
+        174,
+        227
+      ],
+      "sha256": "e521e1188d7dd71fc783c4885c241906c8bb63d246195330f3f3bd87eabc7ce0",
+      "atlas_rect": [
+        76,
+        891,
+        80,
+        216
+      ]
+    },
+    {
+      "id": 18,
+      "name": "wall_display_on_stand_without_text",
+      "file": "sprites/18_wall_display_on_stand_without_text.png",
+      "width": 164,
+      "height": 222,
+      "pivot_pixels": [
+        82,
+        214
+      ],
+      "source_cell": [
+        244,
+        1007,
+        500,
+        1270
+      ],
+      "source_trim": [
+        70,
+        18,
+        218,
+        224
+      ],
+      "sha256": "a3c97f618a1b91399c393f20c82cb1e08a1a1ce12f8bf79053a244b2291702ca",
+      "atlas_rect": [
+        267,
+        888,
+        164,
+        222
+      ]
+    },
+    {
+      "id": 19,
+      "name": "game_console",
+      "file": "sprites/19_game_console.png",
+      "width": 208,
+      "height": 161,
+      "pivot_pixels": [
+        104,
+        153
+      ],
+      "source_cell": [
+        500,
+        1033,
+        765,
+        1267
+      ],
+      "source_trim": [
+        40,
+        42,
+        232,
+        187
+      ],
+      "sha256": "ed223619cf42edb6f73f4a998596cbd1d7cc1b74ae21faddbbb091aa3ab2bb89",
+      "atlas_rect": [
+        478,
+        918,
+        208,
+        161
+      ]
+    },
+    {
+      "id": 20,
+      "name": "speaker_pair",
+      "file": "sprites/20_speaker_pair.png",
+      "width": 190,
+      "height": 160,
+      "pivot_pixels": [
+        95,
+        152
+      ],
+      "source_cell": [
+        765,
+        1028,
+        1024,
+        1231
+      ],
+      "source_trim": [
+        34,
+        37,
+        208,
+        181
+      ],
+      "sha256": "8b41eb9f7d1f1afafaf2430f95d6f1968bc566b76c8fe7b6baf0da956a059653",
+      "atlas_rect": [
+        720,
+        919,
+        190,
+        160
+      ]
+    },
+    {
+      "id": 21,
+      "name": "stacked_data_cartridges",
+      "file": "sprites/21_stacked_data_cartridges.png",
+      "width": 170,
+      "height": 156,
+      "pivot_pixels": [
+        85,
+        148
+      ],
+      "source_cell": [
+        0,
+        1265,
+        258,
+        1536
+      ],
+      "source_trim": [
+        64,
+        31,
+        218,
+        171
+      ],
+      "sha256": "f1f238a141e17c93d6112531f9963aa8d926beb289cf5b46169065ef0c8e6efe",
+      "atlas_rect": [
+        31,
+        1143,
+        170,
+        156
+      ]
+    },
+    {
+      "id": 22,
+      "name": "shoe_pair",
+      "file": "sprites/22_shoe_pair.png",
+      "width": 184,
+      "height": 144,
+      "pivot_pixels": [
+        92,
+        136
+      ],
+      "source_cell": [
+        258,
+        1270,
+        503,
+        1536
+      ],
+      "source_trim": [
+        42,
+        39,
+        210,
+        167
+      ],
+      "sha256": "dbaa29488e9585a8365da71cfa0c618496015960973a869e605965ac1918ee9a",
+      "atlas_rect": [
+        257,
+        1149,
+        184,
+        144
+      ]
+    },
+    {
+      "id": 23,
+      "name": "folded_blanket",
+      "file": "sprites/23_folded_blanket.png",
+      "width": 201,
+      "height": 150,
+      "pivot_pixels": [
+        100,
+        142
+      ],
+      "source_cell": [
+        503,
+        1267,
+        767,
+        1536
+      ],
+      "source_trim": [
+        37,
+        47,
+        222,
+        181
+      ],
+      "sha256": "ce2910b69fd1ef1b25c309e9c13e470c0d62c663eddf0fa52295c27c3f621030",
+      "atlas_rect": [
+        482,
+        1146,
+        201,
+        150
+      ]
+    },
+    {
+      "id": 24,
+      "name": "small_refrigerator",
+      "file": "sprites/24_small_refrigerator.png",
+      "width": 186,
+      "height": 211,
+      "pivot_pixels": [
+        93,
+        203
+      ],
+      "source_cell": [
+        767,
+        1231,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        41,
+        23,
+        211,
+        218
+      ],
+      "sha256": "3b0df564f1866f5abb661d8957567998bc840f3e64e1e19ee62b9df7693fca73",
+      "atlas_rect": [
+        722,
+        1115,
+        186,
+        211
+      ]
+    }
+  ]
+}

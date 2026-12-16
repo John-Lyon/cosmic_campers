@@ -1,0 +1,737 @@
+{
+  "pack": "Neon Street",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    1060,
+    1572
+  ],
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite.",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "noodle_street_stall",
+      "file": "sprites/01_noodle_street_stall.png",
+      "width": 217,
+      "height": 256,
+      "pivot_pixels": [
+        108,
+        248
+      ],
+      "source_cell": [
+        0,
+        0,
+        292,
+        304
+      ],
+      "source_trim": [
+        53,
+        53,
+        254,
+        293
+      ],
+      "sha256": "f138d0bc8587548f95c7aebc58068d49cfce5ecc131fa5ad922040515cb997d1",
+      "atlas_rect": [
+        24,
+        3,
+        217,
+        256
+      ]
+    },
+    {
+      "id": 2,
+      "name": "vending_machine",
+      "file": "sprites/02_vending_machine.png",
+      "width": 157,
+      "height": 238,
+      "pivot_pixels": [
+        78,
+        230
+      ],
+      "source_cell": [
+        292,
+        0,
+        513,
+        303
+      ],
+      "source_trim": [
+        38,
+        64,
+        179,
+        286
+      ],
+      "sha256": "11040dc935f8ec18e497ded1adade6e2e8670989166f102e2e2ba844dc536c73",
+      "atlas_rect": [
+        319,
+        12,
+        157,
+        238
+      ]
+    },
+    {
+      "id": 3,
+      "name": "public_bench",
+      "file": "sprites/03_public_bench.png",
+      "width": 220,
+      "height": 182,
+      "pivot_pixels": [
+        110,
+        174
+      ],
+      "source_cell": [
+        513,
+        0,
+        792,
+        313
+      ],
+      "source_trim": [
+        42,
+        118,
+        246,
+        284
+      ],
+      "sha256": "9d678e6c3d242492b83f53579eefbabb3b1373cbb7a195ab95660316e1799d03",
+      "atlas_rect": [
+        552,
+        40,
+        220,
+        182
+      ]
+    },
+    {
+      "id": 4,
+      "name": "street_lamp",
+      "file": "sprites/04_street_lamp.png",
+      "width": 139,
+      "height": 262,
+      "pivot_pixels": [
+        69,
+        254
+      ],
+      "source_cell": [
+        792,
+        0,
+        1024,
+        326
+      ],
+      "source_trim": [
+        34,
+        44,
+        157,
+        290
+      ],
+      "sha256": "de45ead5761a18188bff8cd01b1c59202350540f422158cbc80c39002e67c6e1",
+      "atlas_rect": [
+        858,
+        0,
+        139,
+        262
+      ]
+    },
+    {
+      "id": 5,
+      "name": "holographic_sign_on_solid_stand_without_text",
+      "file": "sprites/05_holographic_sign_on_solid_stand_without_text.png",
+      "width": 126,
+      "height": 224,
+      "pivot_pixels": [
+        63,
+        216
+      ],
+      "source_cell": [
+        0,
+        304,
+        263,
+        537
+      ],
+      "source_trim": [
+        88,
+        10,
+        198,
+        218
+      ],
+      "sha256": "2dac19d3bf583ba3a771c96842870109c6dda683bb67262e1bef29f93eb24f94",
+      "atlas_rect": [
+        69,
+        281,
+        126,
+        224
+      ]
+    },
+    {
+      "id": 6,
+      "name": "utility_kiosk",
+      "file": "sprites/06_utility_kiosk.png",
+      "width": 178,
+      "height": 222,
+      "pivot_pixels": [
+        89,
+        214
+      ],
+      "source_cell": [
+        263,
+        303,
+        543,
+        556
+      ],
+      "source_trim": [
+        67,
+        18,
+        229,
+        224
+      ],
+      "sha256": "a7f998dfee377cc83e74908202852b12df062dbc206d6872dc3a48432e0a74b8",
+      "atlas_rect": [
+        308,
+        282,
+        178,
+        222
+      ]
+    },
+    {
+      "id": 7,
+      "name": "garbage_bin",
+      "file": "sprites/07_garbage_bin.png",
+      "width": 138,
+      "height": 195,
+      "pivot_pixels": [
+        69,
+        187
+      ],
+      "source_cell": [
+        543,
+        313,
+        767,
+        551
+      ],
+      "source_trim": [
+        51,
+        30,
+        173,
+        209
+      ],
+      "sha256": "a1cba087e84ec15df5516ff2bc9ea611a7fcebe93f629ea385c443490cc06ed2",
+      "atlas_rect": [
+        593,
+        295,
+        138,
+        195
+      ]
+    },
+    {
+      "id": 8,
+      "name": "recycling_crate",
+      "file": "sprites/08_recycling_crate.png",
+      "width": 170,
+      "height": 170,
+      "pivot_pixels": [
+        85,
+        162
+      ],
+      "source_cell": [
+        767,
+        326,
+        1024,
+        538
+      ],
+      "source_trim": [
+        52,
+        36,
+        206,
+        190
+      ],
+      "sha256": "c3ef5f66b991105c7c2c63674c41d10d5eb69c4fb7d9d43fdabc495816cbfd1c",
+      "atlas_rect": [
+        842,
+        308,
+        170,
+        170
+      ]
+    },
+    {
+      "id": 9,
+      "name": "parking_meter",
+      "file": "sprites/09_parking_meter.png",
+      "width": 90,
+      "height": 233,
+      "pivot_pixels": [
+        45,
+        225
+      ],
+      "source_cell": [
+        0,
+        537,
+        230,
+        800
+      ],
+      "source_trim": [
+        94,
+        16,
+        168,
+        233
+      ],
+      "sha256": "6cbb3d47f43aa9180ddda741fecbe3a0ef81aadd502227c01eba6c5f8d040a6a",
+      "atlas_rect": [
+        87,
+        538,
+        90,
+        233
+      ]
+    },
+    {
+      "id": 10,
+      "name": "traffic_barrier",
+      "file": "sprites/10_traffic_barrier.png",
+      "width": 220,
+      "height": 200,
+      "pivot_pixels": [
+        110,
+        192
+      ],
+      "source_cell": [
+        230,
+        556,
+        548,
+        800
+      ],
+      "source_trim": [
+        62,
+        29,
+        266,
+        213
+      ],
+      "sha256": "3ee45cbb5f8d983885b465d71f9bb4c9e141ea049229daf6923563353da32607",
+      "atlas_rect": [
+        287,
+        555,
+        220,
+        200
+      ]
+    },
+    {
+      "id": 11,
+      "name": "street_bollard",
+      "file": "sprites/11_street_bollard.png",
+      "width": 91,
+      "height": 197,
+      "pivot_pixels": [
+        45,
+        189
+      ],
+      "source_cell": [
+        548,
+        551,
+        730,
+        794
+      ],
+      "source_trim": [
+        52,
+        29,
+        127,
+        210
+      ],
+      "sha256": "07250c50bea784eec4872c06983339e13c93ece5f15ddfbb4b43f2e0948d13d3",
+      "atlas_rect": [
+        617,
+        556,
+        91,
+        197
+      ]
+    },
+    {
+      "id": 12,
+      "name": "delivery_scooter",
+      "file": "sprites/12_delivery_scooter.png",
+      "width": 217,
+      "height": 222,
+      "pivot_pixels": [
+        108,
+        214
+      ],
+      "source_cell": [
+        730,
+        538,
+        1024,
+        790
+      ],
+      "source_trim": [
+        55,
+        23,
+        256,
+        229
+      ],
+      "sha256": "d01cc8da162d065f0d8fe86ac4839b4f2efb12e2e62af152395445ee5f33e6c7",
+      "atlas_rect": [
+        819,
+        544,
+        217,
+        222
+      ]
+    },
+    {
+      "id": 13,
+      "name": "cybernetic_cable_spool",
+      "file": "sprites/13_cybernetic_cable_spool.png",
+      "width": 186,
+      "height": 190,
+      "pivot_pixels": [
+        93,
+        182
+      ],
+      "source_cell": [
+        0,
+        800,
+        269,
+        1015
+      ],
+      "source_trim": [
+        60,
+        30,
+        230,
+        204
+      ],
+      "sha256": "581d3cc6e57f7b18ae4957280ead43540e5a21685df7c6e04bd3b7a091123c9f",
+      "atlas_rect": [
+        39,
+        822,
+        186,
+        190
+      ]
+    },
+    {
+      "id": 14,
+      "name": "rooftop_vent",
+      "file": "sprites/14_rooftop_vent.png",
+      "width": 185,
+      "height": 180,
+      "pivot_pixels": [
+        92,
+        172
+      ],
+      "source_cell": [
+        269,
+        800,
+        519,
+        1010
+      ],
+      "source_trim": [
+        41,
+        30,
+        210,
+        194
+      ],
+      "sha256": "32eb1af2820426085812bbaf0dc1849200662cc45ce2fa379f705c0ccb12d80d",
+      "atlas_rect": [
+        305,
+        827,
+        185,
+        180
+      ]
+    },
+    {
+      "id": 15,
+      "name": "outdoor_air_conditioner",
+      "file": "sprites/15_outdoor_air_conditioner.png",
+      "width": 200,
+      "height": 198,
+      "pivot_pixels": [
+        100,
+        190
+      ],
+      "source_cell": [
+        519,
+        794,
+        788,
+        1032
+      ],
+      "source_trim": [
+        41,
+        33,
+        225,
+        215
+      ],
+      "sha256": "81d2801e0bb9c1177c94d0a3321b55ba21f4988666520d0d820062dd88f06c9c",
+      "atlas_rect": [
+        562,
+        818,
+        200,
+        198
+      ]
+    },
+    {
+      "id": 16,
+      "name": "power_junction_box",
+      "file": "sprites/16_power_junction_box.png",
+      "width": 156,
+      "height": 211,
+      "pivot_pixels": [
+        78,
+        203
+      ],
+      "source_cell": [
+        788,
+        790,
+        1024,
+        1042
+      ],
+      "source_trim": [
+        45,
+        24,
+        185,
+        219
+      ],
+      "sha256": "0156254f8a23b5fbe99e5079ec2808105bf4e3bfd13a45e8cb9fcfdfa44b35e5",
+      "atlas_rect": [
+        849,
+        811,
+        156,
+        211
+      ]
+    },
+    {
+      "id": 17,
+      "name": "blank_digital_billboard_on_stand",
+      "file": "sprites/17_blank_digital_billboard_on_stand.png",
+      "width": 184,
+      "height": 240,
+      "pivot_pixels": [
+        92,
+        232
+      ],
+      "source_cell": [
+        0,
+        1015,
+        263,
+        1275
+      ],
+      "source_trim": [
+        58,
+        12,
+        226,
+        236
+      ],
+      "sha256": "9ead971224ad50c9b4ec4223a4a694533ba0a9380e54efee815992753c4cc448",
+      "atlas_rect": [
+        40,
+        1059,
+        184,
+        240
+      ]
+    },
+    {
+      "id": 18,
+      "name": "news_kiosk",
+      "file": "sprites/18_news_kiosk.png",
+      "width": 212,
+      "height": 237,
+      "pivot_pixels": [
+        106,
+        229
+      ],
+      "source_cell": [
+        263,
+        1010,
+        540,
+        1281
+      ],
+      "source_trim": [
+        38,
+        16,
+        234,
+        237
+      ],
+      "sha256": "cd41398ea891e8b13aac55f6143c3faa5daab6f5e8efa8855a449888b4f03813",
+      "atlas_rect": [
+        291,
+        1060,
+        212,
+        237
+      ]
+    },
+    {
+      "id": 19,
+      "name": "rain_barrel",
+      "file": "sprites/19_rain_barrel.png",
+      "width": 161,
+      "height": 193,
+      "pivot_pixels": [
+        80,
+        185
+      ],
+      "source_cell": [
+        540,
+        1032,
+        772,
+        1252
+      ],
+      "source_trim": [
+        44,
+        23,
+        189,
+        200
+      ],
+      "sha256": "55477f0ffebb2a5cafbc7c61691985447f1de85c9e0f5b68effde6c5c2b227b6",
+      "atlas_rect": [
+        582,
+        1082,
+        161,
+        193
+      ]
+    },
+    {
+      "id": 20,
+      "name": "food_delivery_box",
+      "file": "sprites/20_food_delivery_box.png",
+      "width": 181,
+      "height": 176,
+      "pivot_pixels": [
+        90,
+        168
+      ],
+      "source_cell": [
+        772,
+        1042,
+        1024,
+        1247
+      ],
+      "source_trim": [
+        44,
+        32,
+        209,
+        192
+      ],
+      "sha256": "d4b70374465ec564e9518a0bac64abbf652d36dbae4158e2a5730edb1a65d373",
+      "atlas_rect": [
+        837,
+        1091,
+        181,
+        176
+      ]
+    },
+    {
+      "id": 21,
+      "name": "street_planter",
+      "file": "sprites/21_street_planter.png",
+      "width": 204,
+      "height": 203,
+      "pivot_pixels": [
+        102,
+        195
+      ],
+      "source_cell": [
+        0,
+        1275,
+        259,
+        1536
+      ],
+      "source_trim": [
+        47,
+        23,
+        235,
+        210
+      ],
+      "sha256": "51f88ee653af3ee61cc686a85b4003f3bb8506c42dde3e0f6f6789ab8d44e762",
+      "atlas_rect": [
+        30,
+        1339,
+        204,
+        203
+      ]
+    },
+    {
+      "id": 22,
+      "name": "drone_landing_pad",
+      "file": "sprites/22_drone_landing_pad.png",
+      "width": 265,
+      "height": 190,
+      "pivot_pixels": [
+        132,
+        182
+      ],
+      "source_cell": [
+        259,
+        1281,
+        553,
+        1536
+      ],
+      "source_trim": [
+        26,
+        32,
+        275,
+        206
+      ],
+      "sha256": "7be39b314d6e63e69af48eb6af2bbced1e854c7190ac9136a7309a13a67c68ff",
+      "atlas_rect": [
+        265,
+        1346,
+        265,
+        190
+      ]
+    },
+    {
+      "id": 23,
+      "name": "parcel_locker",
+      "file": "sprites/23_parcel_locker.png",
+      "width": 191,
+      "height": 229,
+      "pivot_pixels": [
+        95,
+        221
+      ],
+      "source_cell": [
+        553,
+        1252,
+        805,
+        1536
+      ],
+      "source_trim": [
+        21,
+        20,
+        196,
+        233
+      ],
+      "sha256": "af8bc3ce033387b16c652522c345481b47b57f8b8ebef2c29ddcf1af03df4b3d",
+      "atlas_rect": [
+        567,
+        1326,
+        191,
+        229
+      ]
+    },
+    {
+      "id": 24,
+      "name": "folded_market_umbrella",
+      "file": "sprites/24_folded_market_umbrella.png",
+      "width": 91,
+      "height": 247,
+      "pivot_pixels": [
+        45,
+        239
+      ],
+      "source_cell": [
+        805,
+        1247,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        59,
+        13,
+        134,
+        244
+      ],
+      "sha256": "105b7fc58520a2f718c16c3a981580f1a43aa995afb0baa41a229f4f865de023",
+      "atlas_rect": [
+        882,
+        1317,
+        91,
+        247
+      ]
+    }
+  ]
+}

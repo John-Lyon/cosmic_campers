@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://218ijx10db1a"]
+
+[ext_resource type="Script" uid="uid://cl0jkshnxpj0o" path="res://Scripts/game_over_screen.gd" id="1_4taic"]
+
+[node name="GameOverScreen" type="Control" unique_id=1416484959]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4taic")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1044994747]
+layout_mode = 0
+mouse_filter = 2
+color = Color(0.08773782, 0.2644189, 0.15533903, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=548230929]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1437947851]
+layout_mode = 2
+
+[node name="GameOverLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1770403076]
+layout_mode = 2
+text = "The Aliens Caught You"
+
+[node name="MessageLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1616641120]
+layout_mode = 2
+text = "Game Over!"
+
+[node name="RestartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1937033695]
+layout_mode = 2
+text = "Restart?
+
+"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=756028317]
+layout_mode = 2
+text = "Quit To Title
+"

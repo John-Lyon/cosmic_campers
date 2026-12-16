@@ -1,0 +1,455 @@
+{
+  "grid": {
+    "tile_width": 128,
+    "tile_height": 64,
+    "wall_height": 128
+  },
+  "projection": "x=64*(u-v), y=32*(u+v)",
+  "canvas_origin": [
+    470,
+    208
+  ],
+  "canvas_size": [
+    960,
+    760
+  ],
+  "floor": [
+    {
+      "tile": "floor_grass_clean",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 1,
+      "v": 1
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "floor_grass_aged",
+      "u": 1,
+      "v": 2
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 2,
+      "v": 1
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 1,
+      "v": 3
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 2,
+      "v": 2
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 3,
+      "v": 1
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 1,
+      "v": 4
+    },
+    {
+      "tile": "floor_paving_stained",
+      "u": 2,
+      "v": 3
+    },
+    {
+      "tile": "floor_paving_stained",
+      "u": 3,
+      "v": 2
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 4,
+      "v": 1
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 1,
+      "v": 5
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 2,
+      "v": 4
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 3,
+      "v": 3
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 4,
+      "v": 2
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 5,
+      "v": 1
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 2,
+      "v": 5
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 3,
+      "v": 4
+    },
+    {
+      "tile": "floor_paving_aged",
+      "u": 4,
+      "v": 3
+    },
+    {
+      "tile": "floor_grass_aged",
+      "u": 5,
+      "v": 2
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 3,
+      "v": 5
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 4,
+      "v": 4
+    },
+    {
+      "tile": "floor_paving_clean",
+      "u": 5,
+      "v": 3
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 4,
+      "v": 5
+    },
+    {
+      "tile": "floor_grass_stained",
+      "u": 5,
+      "v": 4
+    },
+    {
+      "tile": "floor_grass_clean",
+      "u": 5,
+      "v": 5
+    }
+  ],
+  "walls": [],
+  "fixtures": [
+    {
+      "tile": "garden_fence_u",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_v",
+      "u": 0,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_u",
+      "u": 1,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_v",
+      "u": 0,
+      "v": 1
+    },
+    {
+      "tile": "garden_fence_u",
+      "u": 2,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_v",
+      "u": 0,
+      "v": 2
+    },
+    {
+      "tile": "garden_gate_u",
+      "u": 3,
+      "v": 0
+    },
+    {
+      "tile": "garden_gate_v",
+      "u": 0,
+      "v": 3
+    },
+    {
+      "tile": "garden_fence_u",
+      "u": 4,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_v",
+      "u": 0,
+      "v": 4
+    },
+    {
+      "tile": "garden_fence_u",
+      "u": 5,
+      "v": 0
+    },
+    {
+      "tile": "garden_fence_v",
+      "u": 0,
+      "v": 5
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 0,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 0
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 1,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 1
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 2,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 2
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 3,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 3
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 4,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 4
+    },
+    {
+      "tile": "foundation_edge_u",
+      "u": 5,
+      "v": 6
+    },
+    {
+      "tile": "foundation_edge_v",
+      "u": 6,
+      "v": 5
+    }
+  ],
+  "props": [
+    {
+      "file": "sprites/01_ventilation_fan_housing.png",
+      "u": 0.95,
+      "v": 0.8,
+      "display_width": 120,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.538117,
+      "screen_anchor": [
+        480,
+        264
+      ]
+    },
+    {
+      "file": "sprites/03_water_tank_on_frame.png",
+      "u": 1.8,
+      "v": 2.5,
+      "display_width": 125,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.661376,
+      "screen_anchor": [
+        425,
+        346
+      ]
+    },
+    {
+      "file": "sprites/02_air_conditioner_unit.png",
+      "u": 3.8,
+      "v": 0.85,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.49505,
+      "screen_anchor": [
+        659,
+        357
+      ]
+    },
+    {
+      "file": "sprites/05_antenna_mast.png",
+      "u": 0.85,
+      "v": 3.8,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.472727,
+      "screen_anchor": [
+        281,
+        357
+      ]
+    },
+    {
+      "file": "sprites/04_satellite_dish.png",
+      "u": 4.0,
+      "v": 2.5,
+      "display_width": 100,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.520833,
+      "screen_anchor": [
+        566,
+        416
+      ]
+    },
+    {
+      "file": "sprites/09_metal_maintenance_workbench.png",
+      "u": 2.8,
+      "v": 3.8,
+      "display_width": 110,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.488889,
+      "screen_anchor": [
+        406,
+        419
+      ]
+    },
+    {
+      "file": "sprites/11_cable_spool.png",
+      "u": 1.9,
+      "v": 4.7,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.293785,
+      "screen_anchor": [
+        291,
+        419
+      ]
+    },
+    {
+      "file": "sprites/14_maintenance_ladder.png",
+      "u": 4.8,
+      "v": 1.9,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.416,
+      "screen_anchor": [
+        656,
+        422
+      ]
+    },
+    {
+      "file": "sprites/21_utility_junction_box.png",
+      "u": 3.5,
+      "v": 4.8,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.385185,
+      "screen_anchor": [
+        387,
+        474
+      ]
+    },
+    {
+      "file": "sprites/06_solar_panel_on_frame.png",
+      "u": 4.8,
+      "v": 4.1,
+      "display_width": 52,
+      "layer": 1,
+      "lift": 0,
+      "scale": 0.225108,
+      "screen_anchor": [
+        515,
+        493
+      ]
+    }
+  ],
+  "prop_pack": "cyberpunk_city_industrial_rooftops_sprites_v1.0",
+  "prop_note": "Prop \"file\" values refer to sprites/<file> in the separate free PtDesigns sprite pack named in prop_pack (the cleaned v1.0 sprites). Props are not included in this download."
+}
