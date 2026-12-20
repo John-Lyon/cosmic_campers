@@ -499,6 +499,7 @@ shape = SubResource("CapsuleShape2D_m0qpv")
 script = ExtResource("8_ts2rp")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1906018109]
+layer = 0
 
 [node name="GameUI" type="Control" parent="HUD" unique_id=244683391]
 layout_mode = 3

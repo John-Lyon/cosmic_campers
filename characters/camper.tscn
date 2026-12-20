@@ -253,6 +253,7 @@ offset_left = 440.0
 offset_top = 220.0
 offset_right = 840.0
 offset_bottom = 480.0
+mouse_filter = 2
 
 [node name="PauseTitle" type="Label" parent="HUD/GameUI/PausePanel" unique_id=836047218]
 custom_maximum_size = Vector2(125, 40)

@@ -9,7 +9,7 @@ func start_abduction_timer():
 
 	abduction_started = true
 
-	var random_delay = randf_range(10.0, 40.0)
+	var random_delay = randf_range(1.0, 4.0)
 
 	print("Something is watching from the forest...")
 
@@ -17,6 +17,6 @@ func start_abduction_timer():
 
 	print("The aliens are coming!")
 
-	await get_tree().create_timer(5.0).timeout
+	await get_tree().create_timer(2.0).timeout
 
 	get_tree().change_scene_to_file("res://Scenes/Spaceship.tscn")
